@@ -1,6 +1,6 @@
 #[Desenvolvimento](wiki/Desenvolvimento)
-* [Tecnologia](wiki/Desenvolvimento#Tecnologia)
-* [Guia de Desenvolvimento](wiki/Desenvolvimento#Guia)
+* [Tecnologia](wiki/Desenvolvimento#wiki-tecnologia)
+* [Guia de Desenvolvimento](wiki/Desenvolvimento#wiki-guia)
 
 #[Base de Dados](wiki/Base-de-Dados)
 * [Censo Escolar](wiki/Censo-Escolar)
