@@ -11,14 +11,17 @@ O diretório pode conter a seguinte estrutura:
 
 1. QVS: Scripts Qlikview com o processo de ETL para os passos de: Extração, Transformação, Normalização, Agrupamento e Leitura.
 
+* Main.qvs
+   * Script com o include de todos os arquivos QVS e também com parâmetros para a execução, como a escolha de qual etapa (se deseja executar a estração, transformação..) entre outros.
+* Extrator.qvs
+    * Todo o script da etapa de Extração
+* Tranformador.qvs
+    * Todo o script da etapa de Extração
+* Agrupar.qvs
+* Extrator
 
-1.1 Extrator
+Tome este padrão de diretório apenas como exemplo, não é necessário seguir à risca nem 
 
-    Qliview Scripts, a, that has the ETL process itself
-
-    Qlikview (QVW)
-
-    Helps to check data using dashboards and can run the QVS
 
 
 * QVS:
@@ -48,7 +51,9 @@ Mudanças de nomes, agrupamentos e outras operações de transformação dos dad
 Esta é a etapa mais importante do processo, onde é feita a validação de todos os dados. 
 O ideal é que a homologação seja feita utilizando uma outra fonte de dados, que tenha dados consolidados ou de alguma forma que possa validar com o microdados.
 
-Por exemplo, no caso do Censo Superior temos informações de microdados, ou seja, a quantidade de vagas para cada universidade existente. Mas existe uma outra fonte de dados, que mostra o número total de vagas por estado. Portanto deve ser feito um agrupamento dos dados obtidos neste processo e então comparar com a outra fonte de dados.
+#### Exemplo 
+
+No caso do Censo Superior temos informações de microdados, ou seja, a quantidade de vagas para cada universidade existente. Mas existe uma outra fonte de dados, que mostra o número total de vagas por estado. Portanto deve ser feito um agrupamento dos dados obtidos neste processo e então comparar com a outra fonte de dados.
 
 Uma dica de como realizar a homologação é:
 1. Crie uma tabela contendo os dados somados, obtidos por meio da etapa final de ETL.
