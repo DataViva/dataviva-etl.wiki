@@ -32,18 +32,18 @@ Outro problema comum com conversão é, durante a mudança de um padrão para ou
 Os DE-PARA construídos neste processo são:
 
 * 'NCM1996xNCM2002'
-** Converte classificação de 1996 para 2002
+* * Converte classificação de 1996 para 2002
 * 'NCM1996xNCM2002_erros'
 * 'NCM1996xNCM2002_em2002'
-** Após identificar classificações em 2002 que não existiam no NCM2002, fizemos uma de correção
+* * Após identificar classificações em 2002 que não existiam no NCM2002, fizemos uma de correção
 * 'NCM2002xNCM2007'
-** Converte classificação de 2002 para 2007
+* * Converte classificação de 2002 para 2007
 * 'NCM1996xNCM2002_em2007'
-** Em 2007 é feita uma conversão de 1996 -> 2002 , nisso este DE-PARA corrige erros encontrados neste conversão
+* * Em 2007 é feita uma conversão de 1996 -> 2002 , nisso este DE-PARA corrige erros encontrados neste conversão
 * 'NCM2002xNCM2007_em2007'
-** Em 2007 é feita uma conversão de 2002 -> 2007 , nisso este DE-PARA corrige erros encontrados neste conversão.
+* * Em 2007 é feita uma conversão de 2002 -> 2007 , nisso este DE-PARA corrige erros encontrados neste conversão.
 * 'NCM2002xNCM2007_erros'
-** Realiza a correção de erros encontrados na conversão de 2002 para 2007
+* * Realiza a correção de erros encontrados na conversão de 2002 para 2007
 
 
 Por fim é feito uma unificação de todos os anos em um arquivo único, MDIC.qvd. 
