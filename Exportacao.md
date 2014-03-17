@@ -1,1 +1,42 @@
-Exportacao
+# Entrada de Dados
+
+Os arquivos são fornecidos em formato texto com formato de registro fixo, contendo um arquivo por ano. 
+
+
+O órgão responsável por estes dados é a SECEX - Secretaria de Comércio Exterior do Ministério do Desenvolvimento, Indústria e Comércio Exterior (MDIC). Os dados são fornecidos por meio de convênio que garante a informação mais desagregada, mas para este projeto é feita uma agregação.
+
+# Extração
+
+O processo de extração realiza apenas o corte das variáveis utilizada e então grava o resultado na pasta abaixo, contendo o mesmo nome do arquivo original:
+
+* \qvd\extrator\201301.txt.qvd
+
+Os campos utilizados na extração são:
+
+* ANO, MES, NCM, PAIS, UF, PORTO, MUNICÍPIO, UNIDADE, QUANTIDADE, KGLIQUIDO, VALORFOB
+
+De 2000 a 2011 o formato dos arquivos são iguais, somente para os dados de 2012 o arquivo muda de formato texto com separador | .
+
+# Transformador
+
+A transformação não tem qualquer operação de cálculo ou filtro, consiste apenas em realizar a conversão da classificação de NCM (Nomenclatura Comum do MERCOSUL ).
+
+Nesta etapa fazemos a conversão de todos os NCM para o NCM 2007, ou seja, quem utilizar NCM1996, NCM2002 ou NCM 2012 deve passar a ter classificação NCM 2007.
+
+## NCM
+
+Para isso fizemos uma análise e criamos diversos arquivos de DE-PARA, ou seja, de conversão de um determinado NCM para outro.
+
+Outro problema comum com conversão é, durante a mudança de um padrão para outro, os usuários continuam fornecendo a classificação antiga. Por exemplo, em 2002 passou de NCM 1996 para NCM 2002. Mesmo assim, nos registros de 2002, existem registros com valores de NCM 1996. Para isso criamos DE-PARA que realizam a conversão de classificações errôneas.
+
+* 'NCM1996xNCM2002'
+* 'NCM1996xNCM2002_erros'
+* 'NCM2002xNCM2007'
+* 'NCM1996xNCM2002_em2002'
+* 'NCM2002xNCM2007_erros'
+* 'NCM1996xNCM2002_em2007'
+* 'NCM2002xNCM2007_em2007'
+* 'NCM2002xNCM2007_erros'
+* 'NCM1996xNCM2002'
+
+Por fim é feito uma unificação de todos os anos em um arquivo único, MDIC.qvd. 
