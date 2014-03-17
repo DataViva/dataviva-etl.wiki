@@ -25,6 +25,7 @@ O diretório pode conter a seguinte estrutura:
 
 ## Processo
 
+Todo o processo deve ser escrito utilizando a ferramenta Qlikview e acompanhando os padrões descritos aqui. Nenhum processo manual deve ser realizado, ou seja, da forma como os dados são obtidos do responsável ele deve ser utilizado nos processos seguintes.
 
 ### Extração
 
@@ -42,6 +43,17 @@ Mudanças de nomes, agrupamentos e outras operações de transformação dos dad
 
  Muitos dados estão segmentados por ano, ou até mesmo dentro de um ano há subgrupos. Sendo assim esta etapa agrupa dados em apenas um.
 
-### Leitura
+### Homologação
+
+Esta é a etapa mais importante do processo, onde é feita a validação de todos os dados. 
+O ideal é que a homologação seja feita utilizando uma outra fonte de dados, que tenha dados consolidados ou de alguma forma que possa validar com o microdados.
+
+Por exemplo, no caso do Censo Superior temos informações de microdados, ou seja, a quantidade de vagas para cada universidade existente. Mas existe uma outra fonte de dados, que mostra o número total de vagas por estado. Portanto deve ser feito um agrupamento dos dados obtidos neste processo e então comparar com a outra fonte de dados.
+
+Uma dica de como realizar a homologação é:
+1. Crie uma tabela contendo os dados somados, obtidos por meio da etapa final de ETL.
+1. Crie uma outra tabela obtendo os dados por meio da outra fonte de dados. O ideal é que este script pegue os dados diretamente da fonte, sem ter que realizar nenhum processo manual nesta fonte.
+1. Faça uma Join da primeira tabela com a segunda, e crie um novo campo onde é feito uma subtração do valor original com o valor da nova fonte.
+1. Por fim faça um filtro obtendo todos os casos onde a subtração de um campo pelo outro deu diferente de zero.
 
 Por fim um passo onde converte estes dados finais em um padrão TXT a ser enviado para a equipe realizar cálculos.
