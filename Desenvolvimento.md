@@ -1,6 +1,12 @@
-Processos, Guia e padrões utilizados no Desenvolvimento
+Processos, Guia e padrões utilizados no Desenvolvimento das bases de dados entre a fonte original e o início dos cálculos do Dataviva.
 
 # Tecnologia
+
+Utilizamos o Qlikview para realizar todo o processo de ETL (Extract , Transform and Load). Todos os scripts ficam em arquivos texto com o código puro, com a extensão .QVS. Existem arquivos .QVW com a inclusão de arquivos de Script QVS e alguns gráficos/tabelas que ajudam no processo de homologação.
+
+Existem algumas dicas e funcionalidades mais utilizadas que vamos incluir aqui como referência.
+
+* NumSum()
 
 
 # Guia
@@ -9,7 +15,9 @@ Processos, Guia e padrões utilizados no Desenvolvimento
 
 O diretório pode conter a seguinte estrutura:
 
-1. QVS: Scripts Qlikview com o processo de ETL para os passos de: Extração, Transformação, Normalização, Agrupamento e Leitura.
+### QVS
+
+Scripts Qlikview com o processo de ETL para os passos de: Extração, Transformação, Normalização, Agrupamento e Leitura.
 
 * Main.qvs
    * Script com o include de todos os arquivos QVS e também com parâmetros para a execução, como a escolha de qual etapa (se deseja executar a estração, transformação..) entre outros.
@@ -20,11 +28,13 @@ O diretório pode conter a seguinte estrutura:
 * Agrupar.qvs
 * Extrator
 
-Tome este padrão de diretório apenas como exemplo, não é necessário seguir à risca nem 
+Tome este padrão de diretório apenas como exemplo, não é necessário seguir à risca. O único requisito é que todo o script esteja em arquivos .QVS, pois assim é possível ter versionamento de código.
 
+### QVD
 
+Arquivos QVD são próprios do Qlikview e são formas de gravar dados, Durante o processo de ETL é recomendado que seja guardado 
 
-* QVS:
+### TXT
 
 ## Processo
 
