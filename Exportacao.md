@@ -1,3 +1,7 @@
+ 	
+
+Como padrão o inicio dos scripts fica no arquivo Main.qvs, e os demais são especificados nas etapas abaixo.
+
 # Entrada de Dados
 
 Os arquivos são fornecidos em formato texto com formato de registro fixo, contendo um arquivo por ano. 
@@ -7,7 +11,11 @@ O órgão responsável por estes dados é a SECEX - Secretaria de Comércio Exte
 
 # Extração
 
-O processo de extração realiza apenas o corte das variáveis utilizada e então grava o resultado na pasta abaixo, contendo o mesmo nome do arquivo original:
+O processo de extração realiza apenas o corte das variáveis utilizada, o arquivo de script é:
+
+* Extracao.qvs
+
+Então grava o resultado na pasta abaixo, contendo o mesmo nome do arquivo original:
 
 * \qvd\extrator\201301.txt.qvd
 
@@ -22,6 +30,9 @@ De 2000 a 2011 o formato dos arquivos são iguais, somente para os dados de 2012
 A transformação não tem qualquer operação de cálculo ou filtro, consiste apenas em realizar a conversão da classificação de NCM (Nomenclatura Comum do MERCOSUL ).
 
 Nesta etapa fazemos a conversão de todos os NCM para o NCM 2007, ou seja, quem utilizar NCM1996, NCM2002 ou NCM 2012 deve passar a ter classificação NCM 2007.
+
+O arquivo de script desta etapa é o:
+* Transformacao.qvs
 
 ## NCM
 
@@ -47,3 +58,10 @@ Os DE-PARA construídos neste processo são:
 
 
 Por fim é feito uma unificação de todos os anos em um arquivo único, MDIC.qvd. 
+
+
+# Homologação
+
+* Map.qvs
+* CheckDados.qvs 	
+* Exportar.qvs 	
