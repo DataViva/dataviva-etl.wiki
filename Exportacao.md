@@ -63,5 +63,20 @@ Por fim é feito uma unificação de todos os anos em um arquivo único, MDIC.qv
 # Homologação
 
 * Map.qvs
-* CheckDados.qvs 	
+	
 * Exportar.qvs 	
+
+# CheckDados
+
+Neste arquivo fazemos comparações entre valores encontrados nas diversas etapas do processo.
+Durante o processo temos 3 grandes marcos, são eles:
+* Dados Originais
+* Dados Enviado para Cálculo
+* Dados do Dataviva
+
+Fazemos então duas comparações:
+* DADOS ORIGINAL x ENVIADOS
+* DADOS ENVIADOS x DATAVIVA
+
+Assim este script faz uma comparação de valores agregados encontrados nestas 3 bases. Atualmente estes scripts estão comentados e não são utilizados, mas é uma boa estratégia para conferência dos dados. 
+
