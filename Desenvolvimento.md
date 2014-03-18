@@ -1,13 +1,5 @@
 Processos, Guia e padrões utilizados no Desenvolvimento das bases de dados entre a fonte original e o início dos cálculos do Dataviva.
 
-# Tecnologia
-
-Utilizamos o Qlikview para realizar todo o processo de ETL (Extract , Transform and Load). Todos os scripts ficam em arquivos texto com o código puro, com a extensão .QVS. Existem arquivos .QVW com a inclusão de arquivos de Script QVS e alguns gráficos/tabelas que ajudam no processo de homologação.
-
-Existem algumas dicas e funcionalidades mais utilizadas que vamos incluir aqui como referência.
-
-* NumSum()
-
 
 # Guia
 
@@ -72,3 +64,20 @@ Uma dica de como realizar a homologação é:
 1. Por fim faça um filtro obtendo todos os casos onde a subtração de um campo pelo outro deu diferente de zero.
 
 Por fim um passo onde converte estes dados finais em um padrão TXT a ser enviado para a equipe realizar cálculos.
+
+# Tecnologia
+
+Utilizamos o Qlikview para realizar todo o processo de ETL (Extract , Transform and Load). Todos os scripts ficam em arquivos texto com o código puro, com a extensão .QVS. Existem arquivos .QVW com a inclusão de arquivos de Script QVS e alguns gráficos/tabelas que ajudam no processo de homologação.
+
+Existem algumas dicas e funcionalidades mais utilizadas que vamos incluir aqui como referência.
+
+* NumSum()
+
+## Mapas
+
+Os mapas são muito utilizados, principalmente em casos onde é necessário realizar uma transformação de classificação. Por exemplo, no caso dos dados de emprego temos alguns anos com classificação de ocupação (CBO) de 2002 e outros anos com CBO de 2007. 
+
+Assim criamos um Mapa que serve como um DE-PARA, ou seja, um determinado código X da CBO 2002 deve ser o código Y da CBO 2007. Assim a base de dados de 2002, com originalmente CBO de 2002, passaria a ter a classificação CBO 2007, sendo possível comparar dados de 2002 com 2007, por exemplo.
+
+Forma de aplicar um Mapa:
+* ApplyMap('MapCNAEClassxISIC',valor)
