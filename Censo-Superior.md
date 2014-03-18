@@ -2,7 +2,7 @@
 
 Censo da Educação Superior é fornecido por arquivos texto com formato de registro fixo, contendo um arquivo por ano. 
 
-O órgão responsável por estes dados é a MTE - Ministério do TRabalho e Emprego, através do SISTEMA NACIONAL DE AVALIAÇÃO DA EDUCAÇÃO SUPERIOR. 
+O órgão responsável por estes dados é a MTE - Ministério do Trabalho e Emprego, através do SISTEMA NACIONAL DE AVALIAÇÃO DA EDUCAÇÃO SUPERIOR. 
 
 # Extração
 
