@@ -26,7 +26,13 @@ Tome este padrão de diretório apenas como exemplo, não é necessário seguir 
 
 Arquivos QVD são próprios do Qlikview e são formas de gravar dados, Durante o processo de ETL é recomendado que seja guardado 
 
-### TXT
+### DOC
+
+Alguns arquivos podem ser utilizados para realizar conversões, os DE-PARA, ou até mesmo existem outros documentos que são utilizados como referência. Muito comum colocar aqui arquivos de LEIAME com instruções de como usar a base de dados original.
+
+### DADOS
+
+Por fim temos a pasta com dados, contendo 
 
 ## Processo
 
@@ -34,11 +40,11 @@ Todo o processo deve ser escrito utilizando a ferramenta Qlikview e acompanhando
 
 ### Extração
 
-Apenas pega as informações da fonte original, no máximo faz um corte de campos a ser utilizado
+Apenas pega as informações da fonte original, no máximo faz um corte de campos a ser utilizado e grava o resultado no formato QVD e na pasta QVD\Extracao.
 
 ### Transformação
 
-Mudanças de nomes, agrupamentos e outras operações de transformação dos dados.
+Mudanças de nomes, agrupamentos e outras operações de transformação dos dados. O resultado deve ser um arquivo QVD na pasta QVD\Transformacao.
 
 ### Normalização
 
@@ -69,9 +75,13 @@ Por fim um passo onde converte estes dados finais em um padrão TXT a ser enviad
 
 Utilizamos o Qlikview para realizar todo o processo de ETL (Extract , Transform and Load). Todos os scripts ficam em arquivos texto com o código puro, com a extensão .QVS. Existem arquivos .QVW com a inclusão de arquivos de Script QVS e alguns gráficos/tabelas que ajudam no processo de homologação.
 
+## Geral
+
 Existem algumas dicas e funcionalidades mais utilizadas que vamos incluir aqui como referência.
 
-* NumSum()
+* Include: criamos todos os scripts em arquivos QVS, separado do arquivo compilado QVW. Para incluir estes scripts no QVW é utilizado o comando Include.
+
+* NumSum(): Muito necessário para realizar somas de variáveis que podem vir com vazio, assim ele ignora estes valores durante a soma sem prejudicar o resultado final.
 
 ## Mapas
 
