@@ -2,6 +2,23 @@ Como padrão o Script inicial é o Main.qvs e existe ainda o Doc.txt, onde ficam
 
 * Map.qvs
 
+# Histórico
+
+A estratégia para a normalização e formatação das Bases de Dados da RAIS partiu da criação de um processo automatizado através de rotinas (scripts) utilizando o programa QlikView. Essas rotinas podem ser encontradas no arquivo “Bases MTE.qvw”, localizado em “\Banco de dados\MTE”.
+
+O primeiro passo para a normalização dos dados da RAIS foi identificar quais variáveis seriam utilizadas no projeto e se essas variáveis existiam em todos os bancos de dados. As variáveis que foram utilizadas são as seguintes: Município; Atividade Econômica; Ocupação; Remuneração Média; PIS e CNPJ.
+
+O segundo passo foi identificar se as classificações para Atividade Econômica e Ocupação eram as mesmas em todos os períodos da base de dados. Percebemos que as bases apresentaram mudanças nas classificações ao longo do tempo. Tivemos então que homogeneizar as bases quanto às mudanças nas classificações.
+
+Quanto a Classificação de Ocupações, a base de dados da RAIS segue a Classificação Brasileira de Ocupações (CBO), foi necessário converter a “CBO versão de 1994” para a “CBO versão de 2002”. Isso só ocorreu com o bando de dados do ano de 2002. O arquivo para essa conversão, “Conversion_CBO94_CBO2002.xlxs”, pode ser encontrado em “\Banco de dados\Correspondências das Classificações\CBO”.
+
+Para atividades econômicas, a classificação encontrada na RAIS é a Classificação Nacional de Atividades Econômicas (CNAE). As bases também estavam diferentes, de 2002 a 2005 utiliza-se a CNAE versão de 1995 (também conhecida como CNAE 1.0). Já de 2006 a 2012 a classificação utilizada foi a CNAE 2.0. Foi então feita uma conversão da CNAE 1.0 para a CNAE 2.0. O arquivo para essa conversão, “RAIS_MERGE_CNAE95.xlxs”, pode ser encontrado em “\Banco de dados\Correspondências das Classificações\ISIC”.
+
+Feita a homogeneização das bases de dados para as mesmas classificações, a deixar saber, CNAE2.0 e CBO2002, o terceiro passo foi transformar a classificação CNAE2.0 na classificação internacional de atividades econômicas, International Standard Industrial Classification of All Economic Activities, Rev.4 (ISIC ver.4). O arquivo utilizado para essa conversão foi “Support Table_MTE.xlxs”, localizado em “\Banco de dados\Correspondências das Classificações\ISIC”.
+
+Nessa última etapa foi identificado um problema, pois alguns códigos CNAEs que estavam sendo utilizados para a correspondência com a classificação ISIC estavam em branco, no banco de dados há duas variáveis para identificação da classificação econômica, CNAE classe e a CNAE subclasse. A CNAE subclasse foi utilizada para essa conversão, para os casos que essa variável estava em branco, buscamos os códigos na CNAE classe e os utilizamos para fazer a conversão para ISIC. Esses códigos identificados e seu ISIC correspondente encontram-se no arquivo “CNAExISIC-ClassesRepetidas.xlxs”, localizado em “\Banco de dados\Correspondências das Classificações\ISIC”..
+
+
 # Entrada de Dados
 
 Censo da Educação Superior é fornecido por arquivos texto com formato de registro fixo, contendo um arquivo por ano. 
