@@ -75,6 +75,14 @@ Os mapeamentos de erros levantados são, para cada ano:
 
 Com os mapeamentos de erro em mãos, a equipe faz uma análise e encontrou então correções forçadas para aplicar no ano de 2007. No caso o erro aqui foi a classificação de ocupação declarado erroneamento pela empresa, sendo assim para um determinado empregado em uma determinada empresa (Employee_ID&Establishment_ID), forçamos o valor de CBO. Este caso ficou bem conhecido, são declarações de emprego sobre legisladores.
 
-## Final
+# Envio dos Dados
 
-A homologação final fica então 
+* i)	Employee_ID	PIS/PASEP dos empregados ativosem 31/12
+* ii)	Establishment_ID	CNPJ completo do estabelecimento onde o indivíduo trabalha
+* iii)	Year	Período de referência (ano)
+* iv)	Municipality_ID	Código de identificação do município
+* v)	EconomicActivity_ID_CNAE	Código CNAE de atividade produtiva
+* vi)	WageReceived	Salário do mês de dezembro
+* vii)	BrazilianOcupation_ID	Código Brasileiro de Ocupações
+* viii)	EconomicAtivity_ID_ISIC	Código ISIC de atividade produtiva
+* ix)	AverageMonthlyWage	Salário do Mensal Médio
