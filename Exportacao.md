@@ -106,3 +106,15 @@ Fazemos então duas comparações:
 
 Assim este script faz uma comparação de valores agregados encontrados nestas 3 bases. Atualmente estes scripts estão comentados e não são utilizados, mas é uma boa estratégia para conferência dos dados. 
 
+# Envio de Dados
+
+* i)	Employee_ID	PIS/PASEP dos empregados ativosem 31/12
+* ii)	Establishment_ID	CNPJ completo do estabelecimento onde o indivíduo trabalha
+* iii)	Year	Período de referência (ano)
+* iv)	Municipality_ID	Código de identificação do município
+* v)	EconomicActivity_ID_CNAE	Código CNAE de atividade produtiva
+* vi)	WageReceived	Salário do mês de dezembro
+* vii)	BrazilianOcupation_ID	Código Brasileiro de Ocupações
+* viii)	EconomicAtivity_ID_ISIC	Código ISIC de atividade produtiva
+* ix)	AverageMonthlyWage	Salário do Mensal Médio
+
