@@ -108,13 +108,13 @@ Assim este script faz uma comparação de valores agregados encontrados nestas 3
 
 # Envio de Dados
 
-* i)	Employee_ID	PIS/PASEP dos empregados ativosem 31/12
-* ii)	Establishment_ID	CNPJ completo do estabelecimento onde o indivíduo trabalha
-* iii)	Year	Período de referência (ano)
-* iv)	Municipality_ID	Código de identificação do município
-* v)	EconomicActivity_ID_CNAE	Código CNAE de atividade produtiva
-* vi)	WageReceived	Salário do mês de dezembro
-* vii)	BrazilianOcupation_ID	Código Brasileiro de Ocupações
-* viii)	EconomicAtivity_ID_ISIC	Código ISIC de atividade produtiva
-* ix)	AverageMonthlyWage	Salário do Mensal Médio
+* i)	Year	Mês que foram realizadas as exportações
+* ii)	Month	Ano que foram realizadas as exportações
+* iii)	Municipality_ID	Código de identificação do município exportador
+* iv)	State_ID	Código de identificação da Unidade Federativa produtora
+* v)	TransactedProduct_ID_NCM	Código de identificação do produto exportado
+* vi)	TransactedProduct_ID_HS	Código de identificação do produto exportado
+* vii)	DestinationCoutnry_ID: 	Código de identificação do destino do produto exportado
+* viii)	TransactionAmount_US$_FOB	Valor (US$) do produto exportado, por destino final
+
 
