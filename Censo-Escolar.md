@@ -1,24 +1,51 @@
 # Entrada de Dados
 
-Censo da Educação Superior é fornecido por arquivos texto com formato de registro fixo, contendo um arquivo por ano. 
+Censo Escolar é fornecido por arquivos texto com formato de registro fixo, contendo um arquivo por ano. 
 
-O órgão responsável por estes dados é a MTE - Ministério do Trabalho e Emprego, através do SISTEMA NACIONAL DE AVALIAÇÃO DA EDUCAÇÃO SUPERIOR. 
+O órgão responsável por estes dados é o INEP - Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira. 
+Fonte: [http://portal.inep.gov.br/basica-levantamentos-microdados](http://portal.inep.gov.br/basica-levantamentos-microdados)
 
 # Extração
 
-O processo de extração realiza apenas o corte das variáveis utilizada e então grava o resultado na pasta abaixo, contendo o mesmo nome do arquivo original:
+O processo de extração realiza apenas o corte das variáveis utilizada e então grava o resultado na pasta abaixo. Cada arquivo leva como nome o ano referente às informações extraídas.
 
-* \qvd\extrator\201301.txt.qvd
+* \censoescolar\qvs\extrator\2007.qvs
+* \censoescolar\qvs\extrator\2008.qvs
+* \censoescolar\qvs\extrator\2009.qvs
+* \censoescolar\qvs\extrator\2010.qvs
+* \censoescolar\qvs\extrator\2011.qvs
+* \censoescolar\qvs\extrator\2012.qvs
+* \censoescolar\qvs\extrator\2013.qvs
 
 
 # Transformador
 
-A transformação não tem qualquer operação de cálculo ou filtro, consiste apenas em realizar a conversão da classificação de NCM (Nomenclatura Comum do MERCOSUL ).
+Na transformação foram aplicadas algumas regras para chegarmos ao padrão ideal:
 
+- Foi aplicado um mapa que padroniza os códigos dos cursos nos anos 2007 e 2008, pois os código foram alterados a partir de 2009.
+- Foram mantidos apenas os alunos cuja modalidade de ensino é "Ensino Regular".
 
+## Etapa de Ensino
+- Foi aplicado um mapa onde agrupamos os alunos pela etapa de ensino. Segue abaixo a relação de etapas.
+* ID 1 para as etapas de id: 30, 31, 32, 33 e 34 (Ensino Médio Intergrado)
+* ID 2 para as etapas de id: 39, 40 e 64 (Educação Profissional: Concomitante e Subsequente)
+
+Os arquivos foram nomeados com o ano referente às informações contidas no arquivo.
+
+* \censoescolar\qvs\transformador\2007.qvs
+* \censoescolar\qvs\transformador\2008.qvs
+* \censoescolar\qvs\transformador\2009.qvs
+* \censoescolar\qvs\transformador\2010.qvs
+* \censoescolar\qvs\transformador\2011.qvs
+* \censoescolar\qvs\transformador\2012.qvs
+* \censoescolar\qvs\transformador\2013.qvs
+* \censoescolar\qvs\transformador\ConcatTipoEnsino.qvs
 
 # Saída
 
-A descrição da saída de dados para o processo de está em:
+Foram agrupadas todas as informações distribuídas em arquivos por ano pelo processo de transformação. O arquivo final de agrupamento pode ser visto nos endereços abaixo.
+
+* \censoescolar\qvs\transformador\CensoEscolarFinal.qvs
+* \censoescolar\CensoEscolarFinal.qvw
 
 *  https://github.com/mariohmol/datavivaetl/blob/master/docs/Description_Censo_educ.xlsx
