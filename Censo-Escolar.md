@@ -25,7 +25,7 @@ Na transformação foram aplicadas algumas regras para chegarmos ao padrão idea
 
 ### Código dos Cursos Profissionalizantes
 
-- Foi aplicado um mapa que padroniza os códigos dos cursos nos anos 2007 e 2008, pois os código foram alterados a partir de 2009.
+- Foi aplicado um mapa que regulariza os códigos dos cursos nos anos 2007 e 2008. Estes código foram alterados e padronizados a partir de 2009.
 
 ### Modalidade de Ensino
 
@@ -35,7 +35,7 @@ Na transformação foram aplicadas algumas regras para chegarmos ao padrão idea
 
 Foi aplicado um mapa onde agrupamos os alunos pela etapa de ensino. Segue abaixo a relação de etapas.
 
-* ID 1 para as etapas de id: 30, 31, 32, 33 e 34 (Ensino Médio Intergrado)
+* ID 1 para as etapas de id: 30, 31, 32, 33 e 34 (Ensino Médio Integrado)
 * ID 2 para as etapas de id: 39, 40 e 64 (Educação Profissional: Concomitante e Subsequente)
 
 Os arquivos foram nomeados com o ano referente às informações contidas no arquivo.
@@ -55,5 +55,3 @@ Foram agrupadas todas as informações distribuídas em arquivos por ano pelo pr
 
 * \censoescolar\qvs\transformador\CensoEscolarFinal.qvs
 * \censoescolar\CensoEscolarFinal.qvw
-
-*  https://github.com/mariohmol/datavivaetl/blob/master/docs/Description_Censo_educ.xlsx
