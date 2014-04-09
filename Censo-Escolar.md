@@ -27,6 +27,8 @@ Na transformação foram aplicadas algumas regras para chegarmos ao padrão idea
 
 - Foi aplicado um mapa que regulariza os códigos dos cursos nos anos 2007 e 2008. Estes código foram alterados e padronizados a partir de 2009.
 
+[https://github.com/mariohmol/datavivaetl/blob/master/censoescolar/Mapa_curso_profissionalizante.xlsx](https://github.com/mariohmol/datavivaetl/blob/master/censoescolar/Mapa_curso_profissionalizante.xlsx)
+
 ### Modalidade de Ensino
 
 - Foram mantidos apenas os alunos cuja modalidade de ensino é "Ensino Regular".
