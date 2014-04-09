@@ -21,9 +21,14 @@ O processo de extração realiza apenas o corte das variáveis utilizada e entã
 
 # Transformador
 
-Na transformação foram aplicadas algumas regras para chegarmos ao padrão ideal:
+Na transformação foram aplicadas algumas regras para chegarmos ao padrão ideal. Seguem abaixo:
+
+### Código dos Cursos Profissionalizantes
 
 - Foi aplicado um mapa que padroniza os códigos dos cursos nos anos 2007 e 2008, pois os código foram alterados a partir de 2009.
+
+### Modalidade de Ensino
+
 - Foram mantidos apenas os alunos cuja modalidade de ensino é "Ensino Regular".
 
 ### Etapa de Ensino
