@@ -2,7 +2,8 @@
 
 Censo Escolar é fornecido por arquivos texto com formato de registro fixo, contendo um arquivo por ano. 
 
-O órgão responsável por estes dados é o INEP - Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira. 
+O órgão responsável por estes dados é o INEP - Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira.
+ 
 Fonte: [http://portal.inep.gov.br/basica-levantamentos-microdados](http://portal.inep.gov.br/basica-levantamentos-microdados)
 
 # Extração
@@ -25,8 +26,9 @@ Na transformação foram aplicadas algumas regras para chegarmos ao padrão idea
 - Foi aplicado um mapa que padroniza os códigos dos cursos nos anos 2007 e 2008, pois os código foram alterados a partir de 2009.
 - Foram mantidos apenas os alunos cuja modalidade de ensino é "Ensino Regular".
 
-## Etapa de Ensino
+### Etapa de Ensino
 - Foi aplicado um mapa onde agrupamos os alunos pela etapa de ensino. Segue abaixo a relação de etapas.
+
 * ID 1 para as etapas de id: 30, 31, 32, 33 e 34 (Ensino Médio Intergrado)
 * ID 2 para as etapas de id: 39, 40 e 64 (Educação Profissional: Concomitante e Subsequente)
 
