@@ -14,3 +14,11 @@ O processo de extração realiza apenas o corte das variáveis utilizada e entã
 # Transformador
 
 A transformação não tem qualquer operação de cálculo ou filtro, consiste apenas em realizar a conversão da classificação de NCM (Nomenclatura Comum do MERCOSUL ).
+
+
+
+# Saída
+
+A descrição da saída de dados para o processo de está em:
+
+*  https://github.com/mariohmol/datavivaetl/blob/master/docs/Description_Censo_educ.xlsx
