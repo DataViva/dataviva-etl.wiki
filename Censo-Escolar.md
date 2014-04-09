@@ -27,7 +27,7 @@ Na transformação foram aplicadas algumas regras para chegarmos ao padrão idea
 - Foram mantidos apenas os alunos cuja modalidade de ensino é "Ensino Regular".
 
 ### Etapa de Ensino
-- Foi aplicado um mapa onde agrupamos os alunos pela etapa de ensino. Segue abaixo a relação de etapas.
+* * Foi aplicado um mapa onde agrupamos os alunos pela etapa de ensino. Segue abaixo a relação de etapas.
 
 * ID 1 para as etapas de id: 30, 31, 32, 33 e 34 (Ensino Médio Intergrado)
 * ID 2 para as etapas de id: 39, 40 e 64 (Educação Profissional: Concomitante e Subsequente)
