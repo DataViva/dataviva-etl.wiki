@@ -86,3 +86,29 @@ Com os mapeamentos de erro em mãos, a equipe faz uma análise e encontrou entã
 * vii)	BrazilianOcupation_ID	Código Brasileiro de Ocupações
 * viii)	EconomicAtivity_ID_ISIC	Código ISIC de atividade produtiva
 * ix)	AverageMonthlyWage	Salário do Mensal Médio
+
+# Homologação no Dataviva
+
+Aqui estão scripts que podem fazer a homologação dos dados direto no banco do dataviva:
+
+ISIC tests:
+
+1.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yi where isic_id = "c" group by year
+2.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yi where isic_id like "c%" and length(isic_id) = 3 group by year
+3.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yi where isic_id like "c%" and length(isic_id) = 5 group by year
+CBO tests:
+
+1.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yo where cbo_id = "4" group by year
+2.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yo where cbo_id like "4%" and length(cbo_id) = 2 group by year
+3.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yo where cbo_id like "4%" and length(cbo_id) = 4 group by year
+
+
+
+GEO tests:
+
+RAIS -- 
+
+1.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yb where bra_id = "mg" group by year
+2.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yb where bra_id like "mg%" and length(bra_id) = 4 group by year
+3.	select year, sum(wage), sum(num_emp), sum(num_est) from rais_yb where bra_id like "mg%" and length(bra_id) = 7 group by year
+4.	select year, sum(val_usd) from secex_yb where bra_id like "mg%" and length(bra_id) = 8 group by year
