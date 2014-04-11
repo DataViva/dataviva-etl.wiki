@@ -46,6 +46,13 @@ Para os anos de 2000 a 2008 há um script de transformação para cada ano, pois
 
 # Saída
 
-A descrição da saída de dados para o processo de está em:
+A descrição da saída de dados pode ser visualizada nas páginas abaixo:
 
-* https://github.com/mariohmol/datavivaetl/blob/master/docs/Description_undergraduate.xlsx
+- [Cursos](https://github.com/mariohmol/datavivaetl/wiki/Nomes-de-Cursos---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
+- [Nível](https://github.com/mariohmol/datavivaetl/wiki/N%C3%ADvel-de-gradua%C3%A7%C3%A3o---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
+- [Modalidade](https://github.com/mariohmol/datavivaetl/wiki/Modalidade---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
+- [Categoria Administrativa](https://github.com/mariohmol/datavivaetl/wiki/Categoria-Administrativa---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
+- [Grau](https://github.com/mariohmol/datavivaetl/wiki/Grau---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
+- [Organização Acadêmica](https://github.com/mariohmol/datavivaetl/wiki/Organiza%C3%A7%C3%A3o-Acad%C3%AAmica---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
+
+O arquivo final gerado tem o formato CSV que pode ser facilmente aberto no Excel ou outro software de planilhas.
