@@ -4,7 +4,7 @@
 
 #[Base de Dados](wiki/Base-de-Dados)
 * [Censo Escolar](wiki/Censo-Escolar)
-* [Censo Superior](wiki/Censo-Superior)
+* [Censo da Educação Superior](wiki/Censo-da-Educa%C3%A7%C3%A3o-Superior)
 * [Emprego](wiki/Emprego)
 * [Exportação](wiki/Exportacao)
 * [Importação](wiki/Importacao)
