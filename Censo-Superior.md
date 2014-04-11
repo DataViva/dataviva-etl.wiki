@@ -15,6 +15,7 @@ O processo de extração realiza apenas o corte das variáveis utilizada e entã
 As bases de dados seguem um padrão de 2001 a 2008 e de 2009 a 2012 outro padrão, assim os arquivos de dados são:
 
 2000 (Padrão igual a 2001, exceto a base de SEQUENCIAIS_COMPLE_DIS.txt)
+
 1. FORMACAO_ESP_DISTANCIA.txt
 2. FORMACAO_ESP_PRESENCIAL.txt
 3. Graduacao_Distancia.txt
@@ -24,6 +25,7 @@ As bases de dados seguem um padrão de 2001 a 2008 e de 2009 a 2012 outro padrã
 7. SEQUENCIAIS_COMPLE_PRESENCIAL.txt
 
 2001 a 2008:
+
 1. FORMACAO_ESP_DISTANCIA.txt
 2. FORMACAO_ESP_PRESENCIAL.txt
 3. Graduacao_Distancia.txt
@@ -32,6 +34,7 @@ As bases de dados seguem um padrão de 2001 a 2008 e de 2009 a 2012 outro padrã
 6. SEQUENCIAIS_COMPLE_PRESENCIAL.txt
 
 2009 a 2012:
+
 1. CURSO.txt
 2. VAGAS_INSCRITOS_EAD.txt (disponível apenas no ano de 2009)
 
