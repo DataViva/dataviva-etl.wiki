@@ -1,3 +1,7 @@
+> O Censo da Educação Superior reúne informações sobre as instituições de ensino superior, seus cursos de graduação presencial ou a distância, cursos sequenciais, vagas oferecidas, inscrições, matrículas, ingressantes e concluintes, além de informações sobre docentes, nas diferentes formas de organização acadêmica e categoria administrativa.
+
+_Texto extraído de: http://inep.gov.br/web/censo-da-educacao-superior em 11/04/2014_
+
 # Entrada de Dados
 
 Censo da Educação Superior é fornecido por arquivos texto com formato de registro fixo, contendo um arquivo por ano. 
