@@ -48,7 +48,7 @@ A transformação é feita para iniciar a padronização das bases de dados e ob
 
 Para os anos de 2000 a 2008 há um script de transformação para cada ano, pois os manuais de extração de dados diferem ano a ano para este período, já no período de 2009 a 2012 o padrão é mais conciso e foi possível executar em apenas um script, que organiza os dados de forma padronizada, como por exemplo, o código abaixo que defini um valor numérico para um Código do Grau Acadêmico, padronizando e facilitando o relacionamento dos dados futuros.
 
-'''
+```
 IF(EH_BACHARELADO = 'S',1,
   IF(EH_LICENCPLENA = 'S',2,
     IF (EH_LICCURTA = 'S',2,
@@ -56,7 +56,7 @@ IF(EH_BACHARELADO = 'S',1,
       )
     )
 ) as CO_GRAU_ACADEMICO,
-'''
+```
 
 No final da tranformação é gerado um arquivo com o mesmo nome do arquivo QVD com um sufixo _T, como por exemplo no ano 2012 o arquivo CURSO.qvd é transformado e um novo arquivo chamado CURSO_T.qvd é criado, com os dados ajustados.
 
