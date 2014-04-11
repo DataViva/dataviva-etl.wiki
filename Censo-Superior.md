@@ -14,7 +14,7 @@ O processo de extração realiza apenas o corte das variáveis utilizada e entã
 
 As bases de dados seguem um padrão de 2001 a 2008 e de 2009 a 2012 outro padrão, assim os arquivos de dados são:
 
-2000 (Padrão igual a 2001, exceto a base de SEQUENCIAIS_COMPLE_DIS.txt)
+### 2000 (Padrão igual a 2001, exceto a base de SEQUENCIAIS_COMPLE_DIS.txt)
 
 1. FORMACAO_ESP_DISTANCIA.txt
 2. FORMACAO_ESP_PRESENCIAL.txt
@@ -24,7 +24,7 @@ As bases de dados seguem um padrão de 2001 a 2008 e de 2009 a 2012 outro padrã
 6. SEQUENCIAIS_COMPLE_DIS.txt
 7. SEQUENCIAIS_COMPLE_PRESENCIAL.txt
 
-2001 a 2008:
+### 2001 a 2008:
 
 1. FORMACAO_ESP_DISTANCIA.txt
 2. FORMACAO_ESP_PRESENCIAL.txt
@@ -33,14 +33,16 @@ As bases de dados seguem um padrão de 2001 a 2008 e de 2009 a 2012 outro padrã
 5. INSTITUICOES.txt
 6. SEQUENCIAIS_COMPLE_PRESENCIAL.txt
 
-2009 a 2012:
+### 2009 a 2012:
 
 1. CURSO.txt
 2. VAGAS_INSCRITOS_EAD.txt (disponível apenas no ano de 2009)
 
 # Transformador
 
-A transformação não tem qualquer operação de cálculo ou filtro, consiste apenas em realizar a conversão da classificação de NCM (Nomenclatura Comum do MERCOSUL ).
+A transformação é feita para iniciar a padronização das bases de dados e obter os resultados de número de vagas, inscritos, matriculados e ingressantes nos cursos superiores.
+
+Para os anos de 2000 a 2008 há um script de transformação para cada ano, pois os manuais de extração de dados diferem ano a ano para este período, já no período de 2009 a 2012 o padrão é mais conciso e foi possível executar em apenas um script. Todos os scripts estão disponíveis em: https://github.com/mariohmol/datavivaetl/tree/master/censosuperior/qvs/transformador
 
 # Saída
 
