@@ -44,6 +44,24 @@ A transformação é feita para iniciar a padronização das bases de dados e ob
 
 Para os anos de 2000 a 2008 há um script de transformação para cada ano, pois os manuais de extração de dados diferem ano a ano para este período, já no período de 2009 a 2012 o padrão é mais conciso e foi possível executar em apenas um script. Todos os scripts estão disponíveis em: https://github.com/mariohmol/datavivaetl/tree/master/censosuperior/qvs/transformador
 
+Ao final, os bancos anuais foram agrupados em um único arquivo com os seguintes campos:
+
+ANO;
+CO_ORGANIZACAO_ACADEMICA;
+CO_MUNICIPIO_CURSO;
+CO_IES;
+CO_GRAU_ACADEMICO;
+CO_CATEGORIA_ADMINISTRATIVA;
+CO_OCDE;
+NO_OCDE;
+CO_MODALIDADE_ENSINO;
+CO_NIVEL_ACADEMICO;
+VAGAS;
+MATRICULADOS;
+CONCLUINTES;
+INGRESSANTES;
+
+
 # Saída
 
 A descrição da saída de dados pode ser visualizada nas páginas abaixo, ou nesta [planilha](https://github.com/mariohmol/datavivaetl/blob/master/docs/Description_undergraduate.xlsx?raw=true):
