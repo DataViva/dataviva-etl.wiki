@@ -46,7 +46,7 @@ Para os anos de 2000 a 2008 há um script de transformação para cada ano, pois
 
 # Saída
 
-A descrição da saída de dados pode ser visualizada nas páginas abaixo:
+A descrição da saída de dados pode ser visualizada nas páginas abaixo, ou nesta [planilha](https://github.com/mariohmol/datavivaetl/blob/master/docs/Description_undergraduate.xlsx?raw=true):
 
 - [Cursos](https://github.com/mariohmol/datavivaetl/wiki/Nomes-de-Cursos---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
 - [Nível](https://github.com/mariohmol/datavivaetl/wiki/N%C3%ADvel-de-gradua%C3%A7%C3%A3o---INEP---Censo-da-Educa%C3%A7%C3%A3o-Superior)
