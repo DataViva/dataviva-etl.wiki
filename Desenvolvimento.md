@@ -91,3 +91,16 @@ Assim criamos um Mapa que serve como um DE-PARA, ou seja, um determinado código
 
 Forma de aplicar um Mapa:
 * ApplyMap('MapCNAEClassxISIC',valor)
+
+# Priorização
+
+Em linhas gerais priorizamos o desenvolvimento do Dataviva, principalmente de atividades de manutenção, em:
+1. Erros de Dados/Calculos (informação errada no site)
+	1.1 Erro de Definição de Regra de Calculo
+	1.2 Erro de implementação da regra 
+	1.3 Erro de visualização
+2. Falta de informação 
+	2.1 não existe complexidade, rca e outros onde deveria existir)
+	2.2 Falta informar ao usuário que tal indicador realmente nao existe pelos fatores X,Y ,Z
+3. Problemas de Navegação
+4. Melhorias Gerais
