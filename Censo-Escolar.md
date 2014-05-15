@@ -57,3 +57,8 @@ Foram agrupadas todas as informações distribuídas em arquivos por ano pelo pr
 
 * \censoescolar\qvs\transformador\CensoEscolarFinal.qvs
 * \censoescolar\CensoEscolarFinal.qvw
+
+## Campos
+
+* Then, “integrated” is a course with high school and technician together, “professional” is a course only technician.
+* In “Integrated” the time of course are 4 years, in general, while “Professional”, are 2 years.
