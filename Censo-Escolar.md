@@ -8,16 +8,12 @@ Fonte: [http://portal.inep.gov.br/basica-levantamentos-microdados](http://portal
 
 # Extração
 
-O processo de extração realiza apenas o corte das variáveis utilizada e então grava o resultado na pasta abaixo. Cada arquivo leva como nome o ano referente às informações extraídas.
 
-* \censoescolar\qvs\extrator\2007.qvs
-* \censoescolar\qvs\extrator\2008.qvs
-* \censoescolar\qvs\extrator\2009.qvs
-* \censoescolar\qvs\extrator\2010.qvs
-* \censoescolar\qvs\extrator\2011.qvs
-* \censoescolar\qvs\extrator\2012.qvs
-* \censoescolar\qvs\extrator\2013.qvs
+O processo de extração já é realizado por meio de scripts Python e ficou bem simples de entender .
+Como o arquivo de entrada é um do tipo registro fixo, este script inicia com a determinação das posições de cada variável utilizada.
 
+Dai o script pega cada arquivo TXT existente na pasta de dados, realiza este mapeamento e salva depois em CSV. Este script pode ser encontrado em: 
+* https://github.com/DataViva/datavivaetl/blob/master/censoescolar/step_1_extract.py#L107
 
 # Transformador
 
