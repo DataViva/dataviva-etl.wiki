@@ -164,6 +164,8 @@ secex_yw - check wld_id aggs
 
 ## Indicators
 
+Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, hs_id and wld_id.
+
 * ECI
 * Diversity (HS / WLD / BRA)
 * Val_usd
