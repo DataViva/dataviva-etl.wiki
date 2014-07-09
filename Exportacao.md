@@ -118,43 +118,19 @@ Assim este script faz uma comparação de valores agregados encontrados nestas 3
 * viii)	TransactionAmount_US$_FOB	Valor (US$) do produto exportado, por destino final
 
 
-# Homologação no Dataviva
-
-Aqui estão scripts que podem fazer a homologação dos dados direto no banco do dataviva:
-
-
-SECEX
-
-1.	select year, sum(val_usd) from secex_yb where bra_id = "mg" group by year
-2.	select year, sum(val_usd) from secex_yb where bra_id like "mg%" and length(bra_id) = 4 group by year
-3.	select year, sum(val_usd) from secex_yb where bra_id like "mg%" and length(bra_id) = 7 group by year
-4.	select year, sum(val_usd) from secex_yb where bra_id like "mg%" and length(bra_id) = 8 group by year
-Each of these results should be the same.
-
-
-HS tests:
-
-1.	select year, sum(val_usd) from secex_yp where hs_id = "02" group by year
-2.	select year, sum(val_usd) from secex_yp where hs_id like "02%" and length(hs_id) = 4 group by year
-3.	select year, sum(val_usd) from secex_yp where hs_id like "02%" and length(hs_id) = 6 group by year
-WLD tests:
-
-1.	select year, sum(val_usd) from secex_yw where wld_id = "na" group by year
-2.	select year, sum(val_usd) from secex_yw where wld_id like "na%" and length(wld_id) = 5 group by year
-
-
 # Banco Dataviva
 
-
+Os scripts que podem fazer a homologação dos dados direto no banco do dataviva estão em:
+* https://github.com/DataViva/datavivaetl/tree/master/exportacao
 
 ## Tables
 
-secex_yb - check bra_id aggs 
-secex_ybp - check bra_id,hs_id aggs 
-secex_ybpw - check bra_id,hs_id,wld aggs 
-secex_ybw - check bra_id,wld_idd aggs 
-secex_yp - check hs_id aggs
-secex_yw - check wld_id aggs 
+* secex_yb - check bra_id aggs 
+* secex_ybp - check bra_id,hs_id aggs 
+* secex_ybpw - check bra_id,hs_id,wld aggs 
+* secex_ybw - check bra_id,wld_idd aggs 
+* secex_yp - check hs_id aggs
+* secex_yw - check wld_id aggs 
 
 ## Aggs
 
