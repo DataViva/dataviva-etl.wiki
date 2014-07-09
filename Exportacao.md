@@ -141,3 +141,34 @@ WLD tests:
 
 1.	select year, sum(val_usd) from secex_yw where wld_id = "na" group by year
 2.	select year, sum(val_usd) from secex_yw where wld_id like "na%" and length(wld_id) = 5 group by year
+
+
+# Banco Dataviva
+
+
+
+## Tables
+
+secex_yb - check bra_id aggs 
+secex_ybp - check bra_id,hs_id aggs 
+secex_ybpw - check bra_id,hs_id,wld aggs 
+secex_ybw - check bra_id,wld_idd aggs 
+secex_yp - check hs_id aggs
+secex_yw - check wld_id aggs 
+
+## Aggs
+
+* bra_id : 2,4,7,8 : We cant check len 2 with others.. just check 4 with 8. To compare 7 with 4,8 necessary to use table attrs_bra_pr
+* hs_id: 2,4,6
+* wld_id: 2, 5
+
+## Indicators
+
+* ECI
+* Diversity (HS / WLD / BRA)
+* Val_usd
+* Growth's
+* RCA
+* Distance
+*  Opportunity
+*  PCI
