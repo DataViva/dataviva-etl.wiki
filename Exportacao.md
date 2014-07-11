@@ -159,7 +159,7 @@ Here a analysis containing information about required information, aggregations 
   * when value exports > 0  RCA must be > 0, else =0, and at any case Null 
 * Distance: For all HS and all locations
   *    (0;1)
-  * required always
+  * required always when Length HS = 6, else must be Null
 *  Opportunity: For all HS and all locations
   *   (-...;+...) in general, (-3;+3)
   * required always
