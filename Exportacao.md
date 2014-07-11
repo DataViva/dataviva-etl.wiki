@@ -167,3 +167,6 @@ Here a analysis containing information about required information, aggregations 
   *    (-...;+...) in general, (-3;+3)
   * required always
 
+There is a known problem about some products that does not have PCI, so those indicators can have wrong values if it happens:
+* ECI 
+* Opportunity
