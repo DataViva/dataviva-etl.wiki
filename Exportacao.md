@@ -144,18 +144,26 @@ Here a analysis containing information about required information, aggregations 
 
 * ECI for all exports regions and all years
   *  (-...;+...) in general, (-3;+3)
+  * required when value exports > 0 and region has at least one RCA >= 1
 * Diversity (HS / WLD / BRA): too for Ocupations (CBO) and ISIC
   *   >=0
+  * required always
 * Val_usd: for all HS
-  *   >= 0
+  *   >= 0 , it cant be null
 * Growth's: for val_usd, number of employes, wage
   *   (-...,+...)
+  * Anual: 2000 is Null, growth_val cant be null, growth_pct can be null if val_usd from last year is 0
+  * 5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if val_usd from past 5 year is 0
 * RCA: For all HS and all locations
   *    >=0
+  * when value exports > 0  RCA must be > 0, else =0, and at any case Null 
 * Distance: For all HS and all locations
   *    (0;1)
+  * required always
 *  Opportunity: For all HS and all locations
   *   (-...;+...) in general, (-3;+3)
+  * required always
 *  PCI: For all HS
   *    (-...;+...) in general, (-3;+3)
+  * required always
 
