@@ -143,11 +143,19 @@ Os scripts que podem fazer a homologação dos dados direto no banco do dataviva
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, hs_id and wld_id.
 
 * ECI for all exports regions and all years
+  *  (-...;+...) in general, (-3;+3)
 * Diversity (HS / WLD / BRA): too for Ocupations (CBO) and ISIC
+  *   >=0
 * Val_usd: for all HS
+  *   >= 0
 * Growth's: for val_usd, number of employes, wage
+  *   (-...,+...)
 * RCA: For all HS and all locations
+  *    >=0
 * Distance: For all HS and all locations
+  *    (0;1)
 *  Opportunity: For all HS and all locations
+  *   (-...;+...) in general, (-3;+3)
 *  PCI: For all HS
+  *    (-...;+...) in general, (-3;+3)
 
