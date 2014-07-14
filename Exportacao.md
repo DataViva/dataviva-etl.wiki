@@ -156,7 +156,7 @@ Here a analysis containing information about required information, aggregations 
   * 5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if val_usd from past 5 year is 0
 * RCA: For all HS and all locations
   *    >=0
-  * when value exports > 0  RCA must be > 0, else =0, and at any case Null 
+  * when value exports > 0  RCA must be > 0, else rca must be null 
 * Distance: For all HS and all locations
   *    (0;1)
   * required always when Length HS = 6, else must be Null
