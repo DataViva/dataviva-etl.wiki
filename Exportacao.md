@@ -170,3 +170,31 @@ Here a analysis containing information about required information, aggregations 
 There is a known problem about some products that does not have PCI, so those indicators can have wrong values if it happens:
 * ECI 
 * Opportunity
+
+## Check with Data Sent
+
+*  1- Export value for all HS;
+
+*  2- Export value for all municipalities;
+
+*  3- Export value for all Planning Regions;
+
+*  4- Export value for all Mesoregions;
+
+*  5- Export value for all UF, remember UF is different of Municipalities, UF producer and Municipality       Exporter;
+
+*  6- Export value for Municipality and HS;
+
+*  7- Export value for all Planning Regions and HS;
+
+*  8- Export value for all Mesoregions and HS;
+
+*  9- Export value for UF and HS;
+
+*  10- Export value for Municipality, HS and Country;
+
+*  11- Export value for all Planning Regions, HS and Country;
+
+*  12- Export value for all Mesoregions, HS and Country;
+
+*  13- Export value for UF, HS and Country;
