@@ -138,6 +138,10 @@ Os scripts que podem fazer a homologação dos dados direto no banco do dataviva
 * hs_id: 2,4,6
 * wld_id: 2, 5
 
+### Report
+
+* 
+
 ## Indicators
 
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, hs_id and wld_id.
@@ -188,27 +192,16 @@ There is a known problem about some products that does not have PCI, so those in
 ## Check with Data Sent
 
 *  1- Export value for all HS;
+* secex_yp
 
-*  2- Export value for all municipalities;
+2- Export value for all Regions ( municipalities / Planning Regions / Mesoregions )
+* secex_yb
 
-*  3- Export value for all Planning Regions;
+3- Export value for all UF, remember UF is different of Municipalities, UF producer and Municipality       Exporter;
+* secex_yb
 
-*  4- Export value for all Mesoregions;
+4 - Export value for Municipality/Planning Regions/Mesoregions/UF   and HS;
+* secex_yb
 
-*  5- Export value for all UF, remember UF is different of Municipalities, UF producer and Municipality       Exporter;
-
-*  6- Export value for Municipality and HS;
-
-*  7- Export value for all Planning Regions and HS;
-
-*  8- Export value for all Mesoregions and HS;
-
-*  9- Export value for UF and HS;
-
-*  10- Export value for Municipality, HS and Country;
-
-*  11- Export value for all Planning Regions, HS and Country;
-
-*  12- Export value for all Mesoregions, HS and Country;
-
-*  13- Export value for UF, HS and Country;
+5 - Export value for Municipality/Planning Regions/Mesoregions/UF, HS and Country;
+* secex_ybpw
