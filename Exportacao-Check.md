@@ -1,4 +1,3 @@
-
 ## Aggs
 
 * bra_id : 2,4,7,8 : We cant check len 2 with others.. just check 4 with 8. To compare 7 with 4,8 necessary to use table attrs_bra_pr
@@ -7,7 +6,7 @@
 
 ### Report
 
-* 
+* All testes OK
 
 ## Indicators
 
