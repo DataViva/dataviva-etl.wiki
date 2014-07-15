@@ -171,6 +171,20 @@ There is a known problem about some products that does not have PCI, so those in
 * ECI 
 * Opportunity
 
+### Report
+
+* Found 29200064 Errors in checkValUSD for secex_ybp
+* Found 7350 Errors in checkPCI for secex_yp
+* Found 14483958 Errors in checkOpportunity for secex_ybp
+* Found 329070 Errors in checkDistance for secex_ybp
+* Found 432759 Errors in checkRCA for secex_ybp
+* Found 1806 Errors in checkRCA for secex_yp
+* Found 185625 Errors in checkGrowth for secex_ybp
+* Found 2231 Errors in checkECI for secex_yb
+* Found 1406 Errors in checkECI for secex_yw
+* Found 213013 Errors in checkGrowth for secex_ybp
+
+
 ## Check with Data Sent
 
 *  1- Export value for all HS;
