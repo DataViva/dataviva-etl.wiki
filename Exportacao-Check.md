@@ -60,14 +60,47 @@ There is a known problem about some products that does not have PCI, so those in
 *  1- Export value for all HS;
 * secex_yp
 
-2- Export value for all Regions ( municipalities / Planning Regions / Mesoregions )
+*  2- Export value for all municipalities ;
 * secex_yb
 
-3- Export value for all UF, remember UF is different of Municipalities, UF producer and Municipality       Exporter;
-* secex_yb
+*  3- Export value for all Destinations;
+* secex_yw
 
-4 - Export value for Municipality/Planning Regions/Mesoregions/UF   and HS;
-* secex_yb
 
-5 - Export value for Municipality/Planning Regions/Mesoregions/UF, HS and Country;
-* secex_ybpw
+### Report
+
+* Not found in CSV a value for 3824 / 3824 - Exports of value  30712322.0 in the year 2000
+* Not found in CSV a value for 3825 / 3825 - Exports of value  21507457.0 in the year 2000
+* Not found in CSV a value for 4113 / 4113 - Exports of value  22651.0 in the year 2000
+* Not found in CSV a value for 4807 / 4807 - Exports of value  1267436.0 in the year 2000
+* Not found in CSV a value for 6004 / 6004 - Exports of value  9030059.0 in the year 2000
+* Not found in CSV a value for 6005 / 6005 - Exports of value  1596620.0 in the year 2000
+* Not found in CSV a value for 6006 / 6006 - Exports of value  8372927.0 in the year 2000
+* Not found in CSV a value for 8486 / 8486 - Exports of value  291510.0 in the year 2000
+* Not found in CSV a value for 3824 / 3824 - Exports of value  28944773.0 in the year 2001
+* Not found in CSV a value for 3825 / 3825 - Exports of value  25570054.0 in the year 2001
+* Not found in CSV a value for 4103 / 4103 - Exports of value  780344.0 in the year 2001
+* Not found in CSV a value for 4113 / 4113 - Exports of value  286797.0 in the year 2001
+* Not found in CSV a value for 4807 / 4807 - Exports of value  1230293.0 in the year 2001
+* Not found in CSV a value for 6004 / 6004 - Exports of value  10738001.0 in the year 2001
+* Not found in CSV a value for 6005 / 6005 - Exports of value  1972384.0 in the year 2001
+* Not found in CSV a value for 6006 / 6006 - Exports of value  7287101.0 in the year 2001
+* Not found in CSV a value for 8486 / 8486 - Exports of value  23287.0 in the year 2001
+* Not found in CSV a value for 2853 / 2853 - Exports of value  896.0 in the year 2002
+* Not found in CSV a value for 4103 / 4103 - Exports of value  94885.0 in the year 2002
+* Not found in CSV a value for 8486 / 8486 - Exports of value  7802.0 in the year 2002
+* Not found in CSV a value for 8486 / 8486 - Exports of value  25037.0 in the year 2003
+* Not found in CSV a value for 8508 / 8508 - Exports of value  4761141.0 in the year 2003
+* Not found in CSV a value for 2853 / 2853 - Exports of value  294.0 in the year 2004
+* Not found in CSV a value for 4103 / 4103 - Exports of value  58791.0 in the year 2004
+* Not found in CSV a value for 8486 / 8486 - Exports of value  13061.0 in the year 2004
+* Not found in CSV a value for 8508 / 8508 - Exports of value  4821897.0 in the year 2004
+* Not found in CSV a value for 2853 / 2853 - Exports of value  82868.0 in the year 2005
+* Not found in CSV a value for 8486 / 8486 - Exports of value  175803.0 in the year 2005
+* Not found in CSV a value for 8508 / 8508 - Exports of value  6202294.0 in the year 2005
+* Not found in CSV a value for 2853 / 2853 - Exports of value  266.0 in the year 2006
+* Not found in CSV a value for 8486 / 8486 - Exports of value  139719.0 in the year 2006
+* Not found in CSV a value for 8508 / 8508 - Exports of value  6266581.0 in the year 2006
+* Not found in CSV a value for 9501 / 9501 - Exports of value  108982.0 in the year 2007
+* Not found in CSV a value for 9502 / 9502 - Exports of value  25706.0 in the year 2007
+
