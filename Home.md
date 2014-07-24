@@ -16,5 +16,6 @@
 * [Censo da Educação Superior](wiki/Censo-da-Educa%C3%A7%C3%A3o-Superior)
 * [Emprego](wiki/Emprego)
 * [Exportação](wiki/Exportacao)
+  * [Exportação Check](wiki/Exportacao-Check)
 * [Importação](wiki/Importacao)
 * [Nota Fiscal Eletrônica](wiki/Nfe)
