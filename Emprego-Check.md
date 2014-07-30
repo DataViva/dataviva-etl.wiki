@@ -68,7 +68,60 @@ Here a analysis containing information about required information, aggregations 
 
 ### Report
 
-?
+* checkGrowth_pct : rais_yb
+* checkGrowth : rais_yo
+* checkGrowth : rais_yi
+* checkGrowth : rais_ybi: Found 344454 Errors in checkGrowth for rais_ybi
+* checkGrowth : rais_ybo
+* checkGrowth : rais_ybio
+* checkGrowth_pct : rais_yb
+* checkGrowth : rais_yo: Found 638 Errors in checkGrowth for rais_yo
+* checkGrowth : rais_yi: Found 432 Errors in checkGrowth for rais_yi
+* checkGrowth : rais_ybi: Found 306047 Errors in checkGrowth for rais_ybi
+* checkGrowth : rais_ybo: Found 880 Errors in checkGrowth for rais_ybo
+* checkGrowth : rais_ybio
+
+
+Entering in checkGrowthAnual
+* checkGrowth_val : rais_yb: Found 17199 Errors in checkGrowth_val for rais_yb
+* checkGrowth_val : rais_ybi: Found 21312798 Errors in checkGrowth_val for rais_ybi
+* checkGrowth_val : rais_ybio: Found 29456312 Errors in checkGrowth_val for rais_ybio
+* checkGrowth_val : rais_ybo: Found 1910189 Errors in checkGrowth_val for rais_ybo
+* checkGrowth_val : rais_yi: Found 960 Errors in checkGrowth_val for rais_yi
+* checkGrowth_val : rais_yo: Found 1304 Errors in checkGrowth_val for rais_yo
+
+
+Entering in checkWage
+* checkWage : rais_yb
+* checkWage : rais_ybi: Found 20240252 Errors in checkWage for rais_ybi
+* checkWage : rais_ybio
+* checkWage : rais_ybo
+* checkWage : rais_yi
+* checkWage : rais_yo
+
+Entering in checkImportance
+* checkImportance : rais_yio: Found 742343 Errors in checkImportance for rais_yio
+
+
+Entering in checkDiversity
+* checkDiversity : rais_yi: Found 418 Errors in checkDiversity for rais_yi
+* checkDiversity : rais_yb: Found 1319 Errors in checkDiversity for rais_yb
+* checkDiversity : rais_yo: Found 615 Errors in checkDiversity for rais_yo
+
+
+Entering in checkRCA
+* checkRCA : rais_ybi: Found 2354352 Errors in checkRCA for rais_ybi
+
+Entering in checkDistance
+* checkDistance : rais_ybi
+
+Entering in checkOpportunity
+* checkOpportunity : rais_ybi: Found 23995060 Errors in checkOpportunity for rais_ybi
+
+
+Entering in checkRequired
+* checkRequired : rais_ybio
+
 
 ## Check with Data Sent
 
