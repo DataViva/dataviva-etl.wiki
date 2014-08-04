@@ -6,7 +6,18 @@
 
 ### Report
 
-* ?
+* Entering in checkCBO_ID
+   * checkCBO_ID : rais_ybio:1:2, checkCBO_ID : rais_ybio:2:4,
+   * rais_ybo:1:2: Found 110 Errors in checkCBO_ID for rais_ybo:1:2
+
+* Entering in checkISIC_ID: checkISIC_ID : rais_yi:1:3, checkISIC_ID : rais_ybi:1:3, checkISIC_ID : rais_yi:3:5 , checkISIC_ID : rais_ybi:3:5
+
+* Entering in checkCBO_ID: checkCBO_ID : rais_yo:1:2, checkCBO_ID : rais_ybo:1:2, checkCBO_ID : rais_yo:2:4, checkCBO_ID : rais_ybo:2:4
+
+* Entering in checkBRA_ID: checkBRA_ID : rais_yb, checkBRA_ID : rais_ybi, checkBRA_ID : rais_ybo
+
+* Entering in checkBRA_IDPR: checkBRA_IDPR : rais_yb, checkBRA_IDPR : rais_ybi, checkBRA_IDPR : rais_ybo
+
 
 ## Indicators
 
