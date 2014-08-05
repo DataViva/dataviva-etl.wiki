@@ -11,6 +11,16 @@ Script:
 
 * All testes OK
 
+Entering in checkBRA_ID
+* secex_yb,secex_ybp,secex_ybw,
+
+Entering in checkHS_ID
+* secex_yp:2:4,secex_ybp:2:4,secex_ypw:2:4,secex_ybpw:2:4,
+* secex_yp:4:6,secex_ybp:4:6,secex_ypw:4:6,secex_ybpw:4:6
+
+Entering in checkWLD_ID
+* secex_yw,secex_ybw,secex_ypw,secex_ybpw,
+
 ## Indicators
 
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, hs_id and wld_id.
