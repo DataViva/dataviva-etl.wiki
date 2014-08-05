@@ -4,6 +4,9 @@
 * hs_id: 2,4,6
 * wld_id: 2, 5
 
+Script:
+* https://github.com/DataViva/datavivaetl/blob/master/exportacao/step_2_aggs.py
+
 ### Report
 
 * All testes OK
@@ -41,6 +44,10 @@ There is a known problem about some products that does not have PCI, so those in
 * ECI 
 * Opportunity
 
+
+Script:
+* https://github.com/DataViva/datavivaetl/blob/master/exportacao/step_3_indicators.py
+
 ### Report
 
 * Found 29200064 Errors in checkValUSD for secex_ybp
@@ -66,6 +73,8 @@ There is a known problem about some products that does not have PCI, so those in
 *  3- Export value for all Destinations;
 * secex_yw
 
+Script:
+* https://github.com/DataViva/datavivaetl/blob/master/exportacao/step_4_sent.py
 
 ### Report
 
