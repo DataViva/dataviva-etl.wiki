@@ -92,7 +92,6 @@ Entering in checkRequired
 * checkRequired : rais_ybio - OK
 
 
-
 #### Erros to fix
 
 checkGrowth 
@@ -102,11 +101,11 @@ checkGrowth
 
 checkGrowthAnual
 * Found 17199 Errors in checkGrowth_val for rais_yb
-* Found 1072546 Errors in checkGrowth_val for rais_ybi
-* Found 29456312 Errors in checkGrowth_val for rais_ybio
-* Found 1910189 Errors in checkGrowth_val for rais_ybo
-* Found 960 Errors in checkGrowth_val for rais_yi
-* Found 1304 Errors in checkGrowth_val for rais_yo
+* Found 602211 Errors in checkGrowth_val for rais_ybi
+* Found 820749 Errors in checkGrowth_val for rais_ybio
+* Found 1142556 Errors in checkGrowth_val for rais_ybo
+* Found 529 Errors in checkGrowth_val for rais_yi
+* Found 760 Errors in checkGrowth_val for rais_yo
 
 
 Entering in checkWage
@@ -116,7 +115,7 @@ Entering in checkWage
 
 
 Entering in checkDiversity: 
-* rais_yb,rais_yo,rais_yi
+* rais_yb,rais_yo,rais_yi - OK
 * checkDiversity : rais_yi: Found 418 Errors in checkDiversity for rais_yi
 * checkDiversity : rais_yb: Found 1319 Errors in checkDiversity for rais_yb
 * checkDiversity : rais_yo: Found 615 Errors in checkDiversity for rais_yo
