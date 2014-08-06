@@ -60,12 +60,24 @@ Script:
 
 ### Report
 
-* Found 29200064 Errors in checkValUSD for secex_ybp
-* Found 7350 Errors in checkPCI for secex_yp
-* Found 14483958 Errors in checkOpportunity for secex_ybp
-* Found 329070 Errors in checkDistance for secex_ybp
-* Found 432759 Errors in checkRCA for secex_ybp
-* Found 1806 Errors in checkRCA for secex_yp
+Found 29200064 Errors in checkValUSD for secex_ybp
+* Fill with 0
+
+Found 7350 Errors in checkPCI for secex_yp
+* Missing PCI value
+
+Found 14483958 Errors in checkOpportunity for secex_ybp
+* Missing Opportunity and most of then because of PCI missing 
+
+Found 329070 Errors in checkDistance for secex_ybp
+* All cases are about world distance missing
+
+Found 432759 Errors in checkRCA for secex_ybp
+Found 1806 Errors in checkRCA for secex_yp
+* All HS 6 has RCA and some are missing rca_wld
+* All HS 2 and 4 are missing RCA, better to show it than make a avg o rca's (like is today)
+
+
 * Found 185625 Errors in checkGrowth for secex_ybp
 * Found 2231 Errors in checkECI for secex_yb
 * Found 1406 Errors in checkECI for secex_yw
