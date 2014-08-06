@@ -79,6 +79,22 @@ Here a analysis containing information about required information, aggregations 
 
 ### Report
 
+Entering in checkImportance
+* checkImportance : rais_yio - OK
+
+Entering in checkDistance
+* checkDistance : rais_ybi - OK
+
+Entering in checkOpportunity
+* checkOpportunity : rais_ybi:  - OK
+
+Entering in checkRequired
+* checkRequired : rais_ybio - OK
+
+
+
+#### Erros to fix
+
 checkGrowth 
 * Found 638 Errors in checkGrowth for rais_yo:1:
 * Found 432 Errors in checkGrowth for rais_yi:1:
@@ -98,8 +114,6 @@ Entering in checkWage
 * checkWage : rais_ybi: Found 20240252 Errors in checkWage for rais_ybi
    * Necessary just fill with zero
 
-Entering in checkImportance
-* checkImportance : rais_yio - OK
 
 Entering in checkDiversity: 
 * rais_yb,rais_yo,rais_yi
@@ -110,15 +124,6 @@ Entering in checkDiversity:
 
 Entering in checkRCA
 * checkRCA : rais_ybi: Found 2354352 Errors in checkRCA for rais_ybi
-
-Entering in checkDistance
-* checkDistance : rais_ybi - OK
-
-Entering in checkOpportunity
-* checkOpportunity : rais_ybi:  - OK
-
-Entering in checkRequired
-* checkRequired : rais_ybio - OK
 
 
 ## Check with Data Sent
