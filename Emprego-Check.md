@@ -79,12 +79,19 @@ Here a analysis containing information about required information, aggregations 
 
 ### Report
 
-* checkGrowth_pct : Run again
-* checkGrowth : Run again
+checkGrowth :
+* Found 638 Errors in checkGrowth for rais_yo
+* Found 432 Errors in checkGrowth for rais_yi
+* Found 880 Errors in checkGrowth for rais_ybo
 
 
-Entering in checkGrowthAnual
-* checkGrowth_val : Run again
+checkGrowthAnual
+* Found 17199 Errors in checkGrowth_val for rais_yb
+* Found 1072546 Errors in checkGrowth_val for rais_ybi
+* Found 29456312 Errors in checkGrowth_val for rais_ybio
+* Found 1910189 Errors in checkGrowth_val for rais_ybo
+* Found 960 Errors in checkGrowth_val for rais_yi
+* Found 1304 Errors in checkGrowth_val for rais_yo
 
 
 Entering in checkWage
@@ -93,9 +100,10 @@ Entering in checkWage
    * Necessary just fill with zero
 
 Entering in checkImportance
-* checkImportance : rais_yio: Run again
+* checkImportance : rais_yio - OK
 
 Entering in checkDiversity: 
+* rais_yb,rais_yo,rais_yi
 * checkDiversity : rais_yi: Found 418 Errors in checkDiversity for rais_yi
 * checkDiversity : rais_yb: Found 1319 Errors in checkDiversity for rais_yb
 * checkDiversity : rais_yo: Found 615 Errors in checkDiversity for rais_yo
@@ -105,14 +113,14 @@ Entering in checkRCA
 * checkRCA : rais_ybi: Found 2354352 Errors in checkRCA for rais_ybi
 
 Entering in checkDistance
-* checkDistance : rais_ybi
+* checkDistance : rais_ybi - OK
 
 Entering in checkOpportunity
 * checkOpportunity : rais_ybi: Found 23995060 Errors in checkOpportunity for rais_ybi
 
 
 Entering in checkRequired
-* checkRequired : rais_ybio
+* checkRequired : rais_ybio - OK
 
 
 ## Check with Data Sent
