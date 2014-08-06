@@ -49,7 +49,7 @@ Here a analysis containing information about required information, aggregations 
 * "Growth's": for number of employes, wage
   *  range: (-...,+...)
   *  Anual: 2000 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from last year is 0
-  *  5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from past 5 year is 0
+  *  5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from past 5 year is 0 and has wage/emploees in the current year
 
 
 
@@ -66,7 +66,7 @@ Here a analysis containing information about required information, aggregations 
 * Growth's: for number of employes, wage
   *  range: (-...,+...)
   *  Anual: 2000 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from last year is 0
-  *  5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from past 5 year is 0
+  *  5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from past 5 year is 0 and has wage/emploees in the current year
 
 * "Importante" for all occupations
   *  range: (0;1)
