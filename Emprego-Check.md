@@ -95,11 +95,11 @@ Entering in checkWage
 Entering in checkImportance
 * checkImportance : rais_yio: Run again
 
-Entering in checkDiversity
+Entering in checkDiversity: 
 * checkDiversity : rais_yi: Found 418 Errors in checkDiversity for rais_yi
 * checkDiversity : rais_yb: Found 1319 Errors in checkDiversity for rais_yb
 * checkDiversity : rais_yo: Found 615 Errors in checkDiversity for rais_yo
-
+   * Erros found just for 2004 (checked)
 
 Entering in checkRCA
 * checkRCA : rais_ybi: Found 2354352 Errors in checkRCA for rais_ybi
