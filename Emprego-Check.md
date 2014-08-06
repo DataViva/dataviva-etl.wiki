@@ -79,11 +79,10 @@ Here a analysis containing information about required information, aggregations 
 
 ### Report
 
-checkGrowth :
-* Found 638 Errors in checkGrowth for rais_yo
-* Found 432 Errors in checkGrowth for rais_yi
-* Found 880 Errors in checkGrowth for rais_ybo
-
+checkGrowth 
+* Found 638 Errors in checkGrowth for rais_yo:1:
+* Found 432 Errors in checkGrowth for rais_yi:1:
+* Found 880 Errors in checkGrowth for rais_ybo:1:
 
 checkGrowthAnual
 * Found 17199 Errors in checkGrowth_val for rais_yb
@@ -116,8 +115,7 @@ Entering in checkDistance
 * checkDistance : rais_ybi - OK
 
 Entering in checkOpportunity
-* checkOpportunity : rais_ybi: Found 23995060 Errors in checkOpportunity for rais_ybi
-
+* checkOpportunity : rais_ybi:  - OK
 
 Entering in checkRequired
 * checkRequired : rais_ybio - OK
