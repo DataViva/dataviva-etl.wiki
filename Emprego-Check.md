@@ -6,9 +6,7 @@
 
 ### Report
 
-* Entering in checkCBO_ID
-   * checkCBO_ID : rais_ybio:1:2, checkCBO_ID : rais_ybio:2:4,
-   * rais_ybo:1:2: Found 110 Errors in checkCBO_ID for rais_ybo:1:2
+All OK!
 
 * Entering in checkISIC_ID: checkISIC_ID : rais_yi:1:3, checkISIC_ID : rais_ybi:1:3, checkISIC_ID : rais_yi:3:5 , checkISIC_ID : rais_ybi:3:5
 
@@ -142,9 +140,9 @@ Entering in checkRCA
 
 #### 2010
 
-Entering in checkISIC: OK
+All OK!
 
-Entering in checkBRA:OK
+Necessary to fix problem with this test script:
 
 Entering in checkCBO:
   * ERROR in groupId (2010): 2011.0 / 2011 - Value in CSV 53310974 <> Value in DV 13793875 - Difference: 39517099
@@ -155,11 +153,6 @@ Entering in checkCBO:
   * ERROR in groupId (2010): 3111.0 / 3111 - Value in CSV 83832988 <> Value in DV 65289347 - Difference: 18543641
   * ERROR in groupId (2010): 3121.0 / 3121 - Value in CSV 137066880 <> Value in DV 127607810 - Difference: 9459070
 
-#### 2011
-
-Entering in checkISIC: OK
-
-Entering in checkBRA:OK
 
 Entering in checkCBO
   * ERROR in groupId (2011): 2011.0 / 2011 - Value in CSV 18370256 <> Value in DV 14451981 - Difference: 3918275
@@ -169,8 +162,6 @@ Entering in checkCBO
   * ERROR in groupId (2011): 3011.0 / 3011 - Value in CSV 92527002 <> Value in DV 91867639 - Difference: 659363
   * ERROR in groupId (2011): 3111.0 / 3111 - Value in CSV 81041358 <> Value in DV 71941507 - Difference: 9099851
   * ERROR in groupId (2011): 3121.0 / 3121 - Value in CSV 156013535 <> Value in DV 151890436 - Difference: 4123099
-
-#### 2012
 
   * ERROR in CBO (2012): 2011.0 / 2011 - Value in CSV 16575691 <> Value in DV 16560639 - Difference: 15052
   * ERROR in CBO (2012): 2030.0 / 2030 - Value in CSV 25705426 <> Value in DV 25118529 - Difference: 586897
