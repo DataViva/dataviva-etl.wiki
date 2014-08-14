@@ -4,6 +4,12 @@
 * isic_id: 1,3,5 
 * cbo_id: 1,2,4
 
+Script:
+* https://github.com/DataViva/datavivaetl/blob/master/emprego/step_2_aggs.py
+
+Example:
+python -m emprego.step_2_aggs -m all > CBO.log
+
 ### Report
 
 All OK!
@@ -21,6 +27,11 @@ All OK!
 
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, isic_id and cbo_id.
 
+Script:
+* https://github.com/DataViva/datavivaetl/blob/master/emprego/step_3_indicators.py
+
+Example:
+* python -m emprego.step_3_indicators -m all > ALlSecex.log
 
 ### For Industries:
 
@@ -125,15 +136,17 @@ Entering in checkRCA
 
 ## Check with Data Sent
 
-*  1- Export value for all ISIC;
-* rais_yi
+1- Export value for all ISIC ( rais_yi )
 
-*  2- Export value for all municipalities ;
-* rais_yb
+2- Export value for all municipalities (rais_yb)
 
-*  3- Export value for all CBO;
-* rais_yo
+3- Export value for all CBO ( rais_yo )
 
+Script:
+https://github.com/DataViva/datavivaetl/blob/master/emprego/step_4_sent.py
+
+Example:
+* python -m emprego.step_4_sent -m all -y all > step_4_sent.log
 
 ### Report
 
