@@ -8,7 +8,8 @@ Script:
 * https://github.com/DataViva/datavivaetl/blob/master/emprego/step_2_aggs.py
 
 Example:
-python -m emprego.step_2_aggs -m all > CBO.log
+python -m emprego.step_2_aggs -m all > ALL.log
+
 
 ### Report
 
