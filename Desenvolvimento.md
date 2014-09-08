@@ -133,8 +133,11 @@ Esta etapa faz a validação entre a Data Sent e a base gerada para o Dataviva, 
 
 ## 4: Dataviva x Dataviva
 
-Como esta aplicação utiliza um grande volume de dados muitos cálculos e agrupamentos são realizados 
-Por fim realizamos uma validação dentro do próprio Dataviva. Esta validação é necessária pois 
+Como esta aplicação utiliza um grande volume de dados, os cálculos de indicadores e agrupamentos são realizados previamente. Portanto o banco de dados contém todas as possibilidades de cruzamentos com valores já computados, ou seja, em nenhum momento a aplicação realiza soma ou qualquer cálculo durante a requisição do usuário.
+Tendo isto em mente temos então o mesmo valor duplicado no banco de dados, para exemplificar vamos tomar como base o número de empregados:
+1. Temos o total de empregados por município, grande região e estado. 
+2. Sendo assim se somarmos os valores na tabela de empregados por município para uma determinada região, deve bater com o valor existente na tabela para esta grande região.
 
+Sendo assim esta etapa faz validações de valores e indicadores entre diferentes pontos do banco de dados Dataviva. 
 
 
