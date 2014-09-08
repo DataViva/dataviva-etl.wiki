@@ -104,3 +104,37 @@ Em linhas gerais priorizamos o desenvolvimento do Dataviva, principalmente de at
 	2.2 Falta informar ao usuário que tal indicador realmente nao existe pelos fatores X,Y ,Z
 3. Problemas de Navegação
 4. Melhorias Gerais
+
+# Processo de Homologação
+
+Este processo é definido pela verificação dos valores e indicadores em todas as etapas do processo de inclusão de dados. Existem 4 etapas 
+
+## 1: Site do Responsável pelos Dados x Raw Data 
+
+Chamamos de Raw Data os dados da forma bruta que recebemos pelo órgão responsável pelos dados. Geralmente esta base é um arquivo texto que fica disponível para download, através do site ou de um FTP. Estes dados brutos podem ser tanto enviado por requisição, através de um termo de cooperação, ou por meio de um link disponível ao público.
+
+O que fazemos aqui é uma verificação se o dado consolidado no site do órgão bate com os valores que consolidamos utilizando o Raw Data. Esta portanto é a primeira verificação, onde validamos se os dados que temos como microdados está coerente com a fonte oficial do fornecedor dos dados.
+
+## 2: Raw Data x Data Sent
+
+Com a Raw Data em mãos fazemos algumas manipulações nos dados, como por exemplo:
+
+* Verificar se a classificação está correta, como por exemplo o Código Brasileiro de Ocupação (CBO). Vemos se na Raw Data existem classificações de ocupações indexistentes na lista oficial.
+* Fazemos compatibilizações de classificação, pegando como exemplo a CBO de 2002 e passamos para a correspondente de 2012. 
+* Outras validações e agregações, conforme necessidade que temos ao cruzar bases de dados.
+
+Portanto criamos uma nova base de dados, chamada de Data Sent, que é a Raw Data com algumas alterações. Para validarmos se esta nova base de dados, Data Sent, está coerente, fazemos uma verificação com a Raw Data, é exatamente isto que esta etapa faz.
+
+## 3: Data Sent  x Dataviva
+
+Utilizando a Data Sent fazemos novas agregações, criações de indicadores e valores agrupados, entre outras operações. Com isso geramos uma nova base de dados, a ser utilizada na aplicação Web Dataviva, e chamamos esta base de Base Dataviva.
+
+Esta etapa faz a validação entre a Data Sent e a base gerada para o Dataviva, garantindo que os valores micro e sumarizados continuam íntegros.
+
+## 4: Dataviva x Dataviva
+
+Como esta aplicação utiliza um grande volume de dados muitos cálculos e agrupamentos são realizados 
+Por fim realizamos uma validação dentro do próprio Dataviva. Esta validação é necessária pois 
+
+
+
