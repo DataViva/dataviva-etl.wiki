@@ -2,6 +2,10 @@
 
 # 2: Raw Data x Data Sent
 
+Temos uma verificação dos dados por meio deste script:
+
+https://github.com/DataViva/datavivaetl/blob/master/exportacao/qvs/CheckDados.qvs
+
 # 3: Data Sent  x Dataviva
 
 *  1- Export value for all HS;
