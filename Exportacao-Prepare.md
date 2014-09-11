@@ -1,3 +1,14 @@
+Nesta etapa fazemos a preparação dos arquivos recebidos pelo MDIC / SECEX, que chamamos de Raw Data, para a base de dados a ser utilizada no processo de cálculo, chamada de Data Sent
+
+Estes scripts ficam na pasta:
+* /exportacao/prepare/
+
+Os scripts fazem leitura do Raw Data:
+* /dados/exportacao/raw/
+
+Após transformados o Data Sent é escrito em:
+* /dados/exportacao/sent/
+
 # Extração
 
 O processo de extração realiza apenas o corte das variáveis utilizada, o arquivo de script é:
@@ -12,7 +23,7 @@ Os campos utilizados na extração são:
 
 * ANO, MES, NCM, PAIS, UF, PORTO, MUNICÍPIO, UNIDADE, QUANTIDADE, KGLIQUIDO, VALORFOB
 
-De 2000 a 2011 o formato dos arquivos são iguais, somente para os dados de 2012 o arquivo muda de formato texto com separador | .
+De 2000 a 2011 o formato dos arquivos são em um formato, em 2012 é um formato texto com separador | , e de 2013 em diante é um outro formato. 
 
 # Transformador
 
