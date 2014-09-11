@@ -18,7 +18,7 @@
   * [Emprego Check](wiki/Emprego-Check)
 * [Exportação](wiki/Exportacao)
   * [Exportação Prepare](wiki/Exportacao-Prepare)
-  * [Exportação Calculation](wiki/Exportacao-Calculation)
+  * [Exportação Calc](https://github.com/DataViva/dataviva-scripts/wiki)
   * [Exportação Check](wiki/Exportacao-Check)
 * [Importação](wiki/Importacao)
 * [Nota Fiscal Eletrônica](wiki/Nfe)
