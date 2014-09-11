@@ -2,7 +2,10 @@
 
 Como padrão o inicio dos scripts fica no arquivo Main.qvs, e os demais são especificados nas etapas abaixo.
 
-Veja também o processo de [[Exportacao Check]]
+Os processos de trabalho nas bases de dados de exportação são:
+* [[Exportacao Prepare]]
+* [[Exportacao Calculation]]
+* [[Exportacao Check]]
 
 # Histórico
 
