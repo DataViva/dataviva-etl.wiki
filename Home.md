@@ -12,6 +12,7 @@
 
 
 # [Base de Dados](wiki/Base-de-Dados)
+
 * [Censo Escolar](wiki/Censo-Escolar)
   * [Censo Escolar Prepare](wiki/Censo-Escolar-Prepare)
   * [Censo Escolar Calc](https://github.com/DataViva/dataviva-site/wiki/Scripts)
@@ -29,4 +30,10 @@
   * [Exportação Calc](https://github.com/DataViva/dataviva-site/wiki/Scripts#-secex-calculations)
   * [Exportação Check](wiki/Exportacao-Check)
 * [Importação](wiki/Importacao)
+  * [Importação Prepare](wiki/Importacao-Prepare)
+  * [Importação Calc](https://github.com/DataViva/dataviva-site/wiki/Scripts)
+  * [Importação Check](wiki/Importacao-Check)
 * [Nota Fiscal Eletrônica](wiki/Nfe)
+  * [Nfe Prepare](wiki/Nfe-Prepare)
+  * [Nfe Calc](wiki/Nfe-Prepare)
+  * [Nfe Check](wiki/Nfe-Prepare)
