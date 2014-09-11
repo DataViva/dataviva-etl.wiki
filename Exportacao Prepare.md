@@ -1,4 +1,3 @@
-
 # Extração
 
 O processo de extração realiza apenas o corte das variáveis utilizada, o arquivo de script é:
@@ -81,17 +80,3 @@ Assim este script faz uma comparação de valores agregados encontrados nestas 3
 * vii)	DestinationCoutnry_ID: 	Código de identificação do destino do produto exportado
 * viii)	TransactionAmount_US$_FOB	Valor (US$) do produto exportado, por destino final
 
-
-# Banco Dataviva
-
-Os scripts que podem fazer a homologação dos dados direto no banco do dataviva estão em:
-* https://github.com/DataViva/datavivaetl/tree/master/exportacao
-
-## Tables
-
-* secex_yb - check bra_id aggs 
-* secex_ybp - check bra_id,hs_id aggs 
-* secex_ybpw - check bra_id,hs_id,wld aggs 
-* secex_ybw - check bra_id,wld_idd aggs 
-* secex_yp - check hs_id aggs
-* secex_yw - check wld_id aggs 
