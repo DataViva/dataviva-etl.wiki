@@ -158,5 +158,49 @@ Found 1806 Errors in checkRCA for secex_yp
 * Found 1406 Errors in checkECI for secex_yw
 * Found 213013 Errors in checkGrowth for secex_ybp
 
+### Report DV2
+
+Entering in checkValUSD
+checkValUSD : secex_ymb
+---------------------------
+Found 116109 Errors in checkValUSD for secex_ymb
+checkValUSD : secex_ymbp
+---------------------------
+Found 38225589 Errors in checkValUSD for secex_ymbp
+checkValUSD : secex_ymbpw
+---------------------------
+Found 60994732 Errors in checkValUSD for secex_ymbpw
+checkValUSD : secex_ymbw
+---------------------------
+Found 3334462 Errors in checkValUSD for secex_ymbw
+checkValUSD : secex_ymp
+---------------------------
+Found 23602 Errors in checkValUSD for secex_ymp
+Entering in checkECI
+checkECI : secex_ymb
+---------------------------
+Found 1862 Errors in checkECI for secex_ymb
+checkECI : secex_ymw
+---------------------------
+Found 30718 Errors in checkECI for secex_ymw
+Entering in checkDiversity
+checkDiversity : secex_ymb
+---------------------------
+Found 233687 Errors in checkDiversity for secex_ymb
+checkDiversity : secex_ymp
+---------------------------
+Found 172498 Errors in checkDiversity for secex_ymp
+checkDiversity : secex_ymw
+---------------------------
+Found 31056 Errors in checkDiversity for secex_ymw
+Entering in checkGrowth
+checkGrowth_pct : secex_ymb
+---------------------------
+Found 110600 Errors in checkGrowth_pct for secex_ymb
+checkGrowth : secex_ymw
+---------------------------
+Found 18023 Errors in checkGrowth for secex_ymw
+checkGrowth : secex_ymp
+---------------------------
 
 
