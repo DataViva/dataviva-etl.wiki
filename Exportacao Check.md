@@ -165,16 +165,34 @@ Found 1806 Errors in checkRCA for secex_yp
 * Found 60994732 Errors in checkValUSD for secex_ymbpw
 * Found 3334462 Errors in checkValUSD for secex_ymbw
 * Found 23602 Errors in checkValUSD for secex_ymp
+
 * Found 1862 Errors in checkECI for secex_ymb
 * Found 30718 Errors in checkECI for secex_ymw
+
 * Found 233687 Errors in checkDiversity for secex_ymb
 * Found 172498 Errors in checkDiversity for secex_ymp
 * Found 31056 Errors in checkDiversity for secex_ymw
+
 * Found 110600 Errors in checkGrowth_pct for secex_ymb
 * Found 18023 Errors in checkGrowth for secex_ymw
+* Found 98530 Errors in checkGrowth for secex_ymp
+* Found 5790 Errors in checkGrowth_pct for secex_ymb
+* Found 391 Errors in checkGrowth for secex_ymw
+* Found 4862 Errors in checkGrowth for secex_ymp
 * Found 175540 Errors in checkPCI for secex_ymp
 * Found 22269738 Errors in checkOpportunity for secex_ymbp
 * Found 9158527 Errors in checkDistance for secex_ymbp
+* Found 4375593 Errors in checkRCA for secex_ymbp
+* Found 157572 Errors in checkRCA for secex_ymp
+* Found 110600 Errors in checkGrowth_pct for secex_ymb
+* Found 18023 Errors in checkGrowth for secex_ymw
+
+* Found 175540 Errors in checkPCI for secex_ymp
+
+* Found 22269738 Errors in checkOpportunity for secex_ymbp
+
+* Found 9158527 Errors in checkDistance for secex_ymbp
+
 * Found 4375593 Errors in checkRCA for secex_ymbp
 * Found 157572 Errors in checkRCA for secex_ymp
 
