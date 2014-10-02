@@ -1,0 +1,1 @@
+Same checks from [Exports Check](https://github.com/DataViva/datavivaetl/wiki/Exportacao-Check)
