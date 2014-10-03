@@ -112,8 +112,9 @@ Here a analysis containing information about required information, aggregations 
 ### HS Diversity
 The HS diversity column is calculated for the ymb and ymw tables. After marginalizing over the hs_id column in the ymbp and ymwp tables, respectively, we do a count of all the products at the deepest (6 digit) level for a given year (month = 0) with export value > 0.
 
+| | |
+|---|---|
 |tables|secex_ymb, secex_ymw|
-|-|-|
 |years|all|
 |months|0|
 |bra levels/wld levels|all|
