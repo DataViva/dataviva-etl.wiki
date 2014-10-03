@@ -1,4 +1,4 @@
-# 1: Site do Responsável pelos Dados x Raw Data 
+# 1: Site do Responsável pelos Dados x Raw Data
 
 TODO:
 
@@ -100,6 +100,80 @@ Entering in checkWLD_ID
 
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, hs_id and wld_id.
 
+### ECI
+|table|secex_ymb|
+|-|-|
+|years|all|
+|months|0|
+|bra levels|2 (state), 8 (municipality)|
+|value range|∞|
+
+### HS Diversity
+The HS diversity column is calculated for the ymb and ymw tables. After marginalizing over the hs_id column in the ymbp and ymwp tables, respectively, we do a count of all the products at the deepest (6 digit) level for a given year (month = 0) with export value > 0.
+
+|tables|secex_ymb, secex_ymw|
+|-|-|
+|years|all|
+|months|0|
+|bra levels/wld levels|all|
+|value range|1 &mdash; unique number of 6 digit hs_ids|
+
+### Bra Diversity
+The Bra diversity column is calculated for the ymp and ymw tables. After marginalizing over the bra_id column in the ymbp and ymbw tables, respectively, we do a count of all the municipalities (8 digit bra_ids) for a given year (month = 0) with export value > 0.
+
+|tables|secex_ymp, secex_ymw|
+|-|-|
+|years|all|
+|months|0|
+|hs levels/wld levels|all|
+|value range|1 &mdash; unique number of municipalities|
+
+### Wld Diversity
+The Bra diversity column is calculated for the ymb and ymp tables. After marginalizing over the wld_id column in the ymbw and ympw tables, respectively, we do a count of all the countries (5 digit wld_ids) for a given year (month = 0) with export value > 0.
+
+|tables|secex_ymb, secex_ymp|
+|-|-|
+|years|all|
+|months|0|
+|bra levels/hs levels|all|
+|value range|0 &mdash; unique number of countries|
+
+### RCA
+The share of exports in a region of a given product in relation to the participation of this product in the world trade.
+
+|tables|secex_ymbp|
+|-|-|
+|years|all|
+|months|0|
+|bra level|2 (state), 8 (municipality)|
+|hs level|6 (HS4)|
+|export_val|> 0|
+|value range|0 &mdash; ∞|
+
+### Distance
+A measure of how far the current production structure of a region is in relation to a given product, signifying the difficulty of this region to achieve a comparative advantage in this product.
+
+|tables|secex_ymbp|
+|-|-|
+|years|all|
+|months|0|
+|bra level|2 (state), 8 (municipality)|
+|hs level|6 (HS4)|
+|value range|0 &mdash; 1|
+|other restrictions|For the given year at least 1 location must have an export_val > 0|
+
+### Opportunity Gain
+An index that measures the increase of economic complexity that a product will give a region, meaning, the contribution of a given product to the complexity of the region economy.
+
+|tables|secex_ymbp|
+|-|-|
+|years|all|
+|months|0|
+|bra level|2 (state), 8 (municipality)|
+|hs level|6 (HS4)|
+|value range|∞|
+|other restrictions|Because opp_gain requires knowing the complexity (PCI) of a product, this can only exist for products that have non null PCIs|
+
 * ECI for all exports regions and all years
   *  (-...;+...) in general, (-3;+3)
   * required when value exports > 0 and region has at least one RCA >= 1
@@ -114,7 +188,7 @@ Here a analysis containing information about required information, aggregations 
   * 5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if val_usd from past 5 year is 0
 * RCA: For all HS and all locations
   *    >=0
-  * when value exports > 0  RCA must be > 0, else rca must be null 
+  * when value exports > 0  RCA must be > 0, else rca must be null
 * Distance: For all HS and all locations
   *    (0;1)
   * required always when Length HS = 6, else must be Null
@@ -126,7 +200,7 @@ Here a analysis containing information about required information, aggregations 
   * required always when Length HS = 6, else must be Null
 
 There is a known problem about some products that does not have PCI, so those indicators can have wrong values if it happens:
-* ECI 
+* ECI
 * Opportunity
 
 
@@ -142,7 +216,7 @@ Found 7350 Errors in checkPCI for secex_yp
 * Missing PCI value
 
 Found 14483958 Errors in checkOpportunity for secex_ybp
-* Missing Opportunity and most of then because of PCI missing 
+* Missing Opportunity and most of then because of PCI missing
 
 Found 329070 Errors in checkDistance for secex_ybp
 * All cases are about world distance missing
@@ -188,4 +262,3 @@ Found 1806 Errors in checkRCA for secex_yp
 
 * Found 4375593 Errors in checkRCA for secex_ymbp
 * Found 157572 Errors in checkRCA for secex_ymp
-
