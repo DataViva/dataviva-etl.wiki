@@ -101,8 +101,9 @@ Entering in checkWLD_ID
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, hs_id and wld_id.
 
 ### ECI
+| | |
+|---|---|
 |table|secex_ymb|
-|-|-|
 |years|all|
 |months|0|
 |bra levels|2 (state), 8 (municipality)|
@@ -121,8 +122,9 @@ The HS diversity column is calculated for the ymb and ymw tables. After marginal
 ### Bra Diversity
 The Bra diversity column is calculated for the ymp and ymw tables. After marginalizing over the bra_id column in the ymbp and ymbw tables, respectively, we do a count of all the municipalities (8 digit bra_ids) for a given year (month = 0) with export value > 0.
 
+| | |
+|---|---|
 |tables|secex_ymp, secex_ymw|
-|-|-|
 |years|all|
 |months|0|
 |hs levels/wld levels|all|
@@ -131,8 +133,9 @@ The Bra diversity column is calculated for the ymp and ymw tables. After margina
 ### Wld Diversity
 The Bra diversity column is calculated for the ymb and ymp tables. After marginalizing over the wld_id column in the ymbw and ympw tables, respectively, we do a count of all the countries (5 digit wld_ids) for a given year (month = 0) with export value > 0.
 
+| | |
+|---|---|
 |tables|secex_ymb, secex_ymp|
-|-|-|
 |years|all|
 |months|0|
 |bra levels/hs levels|all|
@@ -141,8 +144,9 @@ The Bra diversity column is calculated for the ymb and ymp tables. After margina
 ### RCA
 The share of exports in a region of a given product in relation to the participation of this product in the world trade.
 
+| | |
+|---|---|
 |tables|secex_ymbp|
-|-|-|
 |years|all|
 |months|0|
 |bra level|2 (state), 8 (municipality)|
@@ -153,8 +157,9 @@ The share of exports in a region of a given product in relation to the participa
 ### Distance
 A measure of how far the current production structure of a region is in relation to a given product, signifying the difficulty of this region to achieve a comparative advantage in this product.
 
+| | |
+|---|---|
 |tables|secex_ymbp|
-|-|-|
 |years|all|
 |months|0|
 |bra level|2 (state), 8 (municipality)|
@@ -165,8 +170,9 @@ A measure of how far the current production structure of a region is in relation
 ### Opportunity Gain
 An index that measures the increase of economic complexity that a product will give a region, meaning, the contribution of a given product to the complexity of the region economy.
 
+| | |
+|---|---|
 |tables|secex_ymbp|
-|-|-|
 |years|all|
 |months|0|
 |bra level|2 (state), 8 (municipality)|
