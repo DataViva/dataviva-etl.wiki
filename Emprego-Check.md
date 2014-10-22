@@ -1,10 +1,10 @@
 ## Aggs
 
-* bra_id : 2,4,7,8 : We cant check len 2 with others.. just check 4 with 8. To compare 7 with 4,8 necessary to use table attrs_bra_pr
-* isic_id: 1,3,5 
-* cbo_id: 1,2,4
+* bra_id : 2,4,6,7,8 : We cant check len 2 with others.. just check 4,6 with 8. To compare 7 with 4,8 necessary to use table attrs_bra_pr
+* cnae_id: 1,6 ( isic was 1,3,5 )
+* cbo_id: 1,4
 
-Script:
+Script: <<TODO DV2>>
 * https://github.com/DataViva/datavivaetl/blob/master/emprego/step_2_aggs.py
 
 Example:
@@ -36,15 +36,15 @@ Example:
 
 ### For Industries:
 
-* "Occupation Diversity" and "Effective Occupation Diversity" for all ISIC, regions and all years
+* "Occupation Diversity" and "Effective Occupation Diversity" for all CNAE, regions and all years
   *  range: >0
   *  required when value employees > 0 for each industry
 
-* "Location Diversity" and "Effective Location Diversity" for all ISIC, regions and all years
+* "Location Diversity" and "Effective Location Diversity" for all CNAE, regions and all years
   *  range: >0
   *  required when value employees > 0 for each location
 
-* "Domestic RCA" for all ISIC, regions and all years
+* "Domestic RCA" for all CNAE, regions and all years
   *  range: >0
   *  required when value employees > 0 for each industry, else domestic rca must be null
 
