@@ -4,8 +4,8 @@
 * cnae_id: 1,6 ( isic was 1,3,5 )
 * cbo_id: 1,4
 
-Script: <<TODO DV2>>
-* https://github.com/DataViva/datavivaetl/blob/master/emprego/step_2_aggs.py
+Script: 
+* https://github.com/DataViva/datavivaetl/blob/master/emprego/check/step_2_aggs.py
 
 Example:
 python -m emprego.step_2_aggs -m all > ALL.log
@@ -13,15 +13,9 @@ python -m emprego.step_2_aggs -m all > ALL.log
 
 ### Report
 
-All OK!
+DV1: All OK!
 
-* Entering in checkISIC_ID: checkISIC_ID : rais_yi:1:3, checkISIC_ID : rais_ybi:1:3, checkISIC_ID : rais_yi:3:5 , checkISIC_ID : rais_ybi:3:5
-
-* Entering in checkCBO_ID: checkCBO_ID : rais_yo:1:2, checkCBO_ID : rais_ybo:1:2, checkCBO_ID : rais_yo:2:4, checkCBO_ID : rais_ybo:2:4
-
-* Entering in checkBRA_ID: checkBRA_ID : rais_yb, checkBRA_ID : rais_ybi, checkBRA_ID : rais_ybo
-
-* Entering in checkBRA_IDPR: checkBRA_IDPR : rais_yb, checkBRA_IDPR : rais_ybi, checkBRA_IDPR : rais_ybo
+DV2: (TODO DV2)
 
 
 ## Indicators
@@ -29,10 +23,10 @@ All OK!
 Here a analysis containing information about required information, aggregations and values domain, considering different aggs as bra_id, isic_id and cbo_id.
 
 Script:
-* https://github.com/DataViva/datavivaetl/blob/master/emprego/step_3_indicators.py
+* https://github.com/DataViva/datavivaetl/blob/master/emprego/check/step_3_indicators.py
 
 Example:
-* python -m emprego.step_3_indicators -m all > ALlSecex.log
+* python -m emprego.check.step_3_indicators -m all > ALlSecex.log
 
 ### For Industries:
 
@@ -56,7 +50,7 @@ Example:
 (-...;+...) in general, (-3;+3)
   *  required always when Length ISIC = 4, else must be Null
 
-* "Growth's": for number of employes, wage
+* "Growth's": for number of employes, wage (TODO DV2)
   *  range: (-...,+...)
   *  Anual: 2000 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from last year or current year is 0
   *  5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from past 5 year is 0 and does not have wage/emploees in the current year
@@ -73,7 +67,7 @@ Example:
   *  range: >0
   *  required when value employees > 0 for each location
 
-* Growth's: for number of employes, wage
+* Growth's: for number of employes, wage (TODO DV2)
   *  range: (-...,+...)
   *  Anual: 2000 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from last year or current year is 0
   *  5 Anual: 2000/2003 is Null, growth_val cant be null, growth_pct can be null if number of employes or wage from past 5 year is 0 and  does not have wage/emploees in the current year
@@ -103,6 +97,8 @@ Entering in checkRequired
 
 
 #### Erros to fix
+
+DV1 
 
 checkGrowth 
 * Found 638 Errors in checkGrowth for rais_yo:1:
@@ -144,15 +140,17 @@ Entering in checkRCA
 3- Export value for all CBO ( rais_yo )
 
 Script:
-https://github.com/DataViva/datavivaetl/blob/master/emprego/step_4_sent.py
+https://github.com/DataViva/datavivaetl/blob/master/emprego/check/step_4_sent.py
 
 Example:
-* python -m emprego.step_4_sent -m all -y all > step_4_sent.log
+* python -m emprego.check.step_4_sent -m all -y all > step_4_sent.log
 
 ### Report
 
 
 #### 2010
+
+DV1:
 
 All OK!
 
