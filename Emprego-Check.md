@@ -131,42 +131,16 @@ Entering in checkRCA
 
 ### Report DV 2
 
-Entering in checkWage
-checkWage : rais_yb
----------------------------
-
-checkWage : rais_ybio
----------------------------
-checkWage : rais_ybo
----------------------------
-checkWage : rais_yi
----------------------------
-checkWage : rais_yo
----------------------------
-Entering in checkImportance
-Entering in checkDiversity
-
-
-
-
-
-
-
-
+* Entering in checkImportance
+* Entering in checkDiversity
 
 #### Erros DV 2
 
-checkWage : rais_ybi
----------------------------
-Found 2810572 Errors in checkWage for rais_ybi
-Entering in checkGrowthAnual,checkGrowth
-* Just 2002 Year
-
-Found 3233050 Errors in checkOpportunity for rais_ybi
-Found 3233050 Errors in checkDistance for rais_ybi
-checkRCA : rais_ybi
----------------------------
-Found 77103 Errors in checkRCA for rais_ybi
+* Found 2810572 Errors in checkWage for rais_ybi
+* Cant Check checkGrowthAnual,checkGrowth: Just 2002 Year
+* Found 3233050 Errors in checkOpportunity for rais_ybi
+* Found 3233050 Errors in checkDistance for rais_ybi
+* Found 77103 Errors in checkRCA for rais_ybi
 
 ## Check with Data Sent
 
