@@ -15,7 +15,7 @@ python -m emprego.step_2_aggs -m all > ALL.log
 
 DV1: All OK!
 
-DV2: (TODO DV2)
+DV2:  All OK!
 
 
 ## Indicators
