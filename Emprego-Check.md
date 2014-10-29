@@ -1,3 +1,21 @@
+# 1: Data Site x Raw Data
+
+We are checking data from the RAIS Website using the aggregate by month and year.
+
+To get data from site, do:
+
+* http://bi.mte.gov.br/bgcaged/login.php
+  * Usuário: basico
+  * Senha: 12345678
+
+# 2: Raw Data x Data Sent
+
+
+# 3: Data Sent  x Dataviva
+
+
+# 4: Dataviva x Dataviva
+
 ## Aggs
 
 * bra_id : 2,4,6,7,8 : We cant check len 2 with others.. just check 4,6 with 8. To compare 7 with 4,8 necessary to use table attrs_bra_pr
