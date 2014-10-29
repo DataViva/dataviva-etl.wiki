@@ -1,6 +1,6 @@
-# 1: Data Responsible Site x Raw Data
+# 1: Data Site x Raw Data
 
-We are checking using the aggregate by month and year.
+We are checking data from the SECEX Website using the aggregate by month and year.
 
 To get data from site, do:
 
@@ -216,7 +216,7 @@ Script:
 * Not found in CSV a value for 9502 / 9502 - Exports of value  25706.0 in the year 2007
 
 
-## 4: Dataviva x Dataviva
+# 4: Dataviva x Dataviva
 
 
 ## Aggs
