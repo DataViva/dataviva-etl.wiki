@@ -6,12 +6,12 @@ To get data from site, do:
 
 * http://aliceweb.mdic.gov.br
 * Go to: "Consultas" and fill the form like above
-* * Exportação 1997 - 2014 NCM 8 dígitos
-* * Apenas Total Geral
-* * Capítulo 2 HS
-* * 01 a 15
+ * Exportação 1997 - 2014 NCM 8 dígitos
+ * Apenas Total Geral
+ * Capítulo 2 HS
+ * 01 a 15
 * Gerar Arquivo
-* * Tipo Texto
+ * Tipo Texto
 * You will receive a email containg 2 files, put the biggest file into dados/exportacao/site/dados.txt
 
 * Necessário especificar como obter os dados do site original
