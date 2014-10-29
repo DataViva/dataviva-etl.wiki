@@ -8,11 +8,9 @@ To get data from site, do:
 * Go to: "Consultas" and fill the form like above
  * Exportação 1997 - 2014 NCM 8 dígitos
  * Apenas Total Geral
- * Capítulo 2 HS
- * 01 a 15
 * Gerar Arquivo
  * Tipo Texto
-* You will receive a email containg 2 files, put the biggest file into dados/exportacao/site/dados.txt
+* You will receive a email containg 2 files, put the biggest file into dados/exportacao/site/dados.txt. This file has the total exports grouped by month and year.
 
 * Necessário especificar como obter os dados do site original
 * Incluir estes arquivos do site original no github
