@@ -388,6 +388,8 @@ Found 1806 Errors in checkRCA for secex_yp
 
 ### Report DV2
 
+VALUSD
+
 * Found 116109 Errors in checkValUSD for secex_ymb
   * 2001	1	ac010002
 
@@ -430,13 +432,22 @@ GROWTH
 * Found 391 Errors in checkGrowth for secex_ymw
 * Found 4862 Errors in checkGrowth for secex_ymp
 
+PCI
+
 * Found 175540 Errors in checkPCI for secex_ymp
+  * 2001	1	010101
+
+OPPORTUNITY
 
 * Found 22269738 Errors in checkOpportunity for secex_ymbp
   * 2001	1	ac	021101
 
+DISTANCE
+
 * Found 9158527 Errors in checkDistance for secex_ymbp
   * 2001	1	ac	021101
+
+RCA 
 
 * Found 4375593 Errors in checkRCA for secex_ymbp
   * 2001	1	ac	09
