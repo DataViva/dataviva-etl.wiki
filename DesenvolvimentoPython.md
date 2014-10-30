@@ -16,6 +16,24 @@ To run a script you have to open terminal console ( in windows CMD) and go to th
 See this example to how you can run it:
 * python -m censoescolar.step_1_extract
 
+# Test Framework
+
+We are some modules to test, as Pytest and Allure Framework, for Testing Report:
+* http://allure.qatools.ru/
+* https://github.com/allure-framework/allure-core
+
+Is not possible to use this framework using Windows 32 or Python 32 bits. So install suing a python 64bits version. So install the Allure for Python:
+* pip install https://github.com/allure-framework/allure-python/archive/master.zip
+
+There is a module in this framework to build the HTML Report:
+* https://github.com/allure-framework/allure-cli
+
+To install over Windows, unzip the Win version, include this folder in PATH ( System Variables ), the you will be able to run as 
+* https://github.com/allure-framework/allure-cli#windows-and-other-unix
+
+* https://github.com/allure-framework/allure-cli/releases/tag/allure-cli-2.1
+
+
 # Development
 
 Every function necessary to do same work that exists in Qlikview are in helpers.py. 
