@@ -362,7 +362,7 @@ There is a known problem about some products that does not have PCI, so those in
 Script:
 * https://github.com/DataViva/datavivaetl/blob/master/exportacao/step_3_indicators.py
 
-### Report
+### Report DV 1
 
 Found 29200064 Errors in checkValUSD for secex_ybp
 * Fill with 0
@@ -381,7 +381,6 @@ Found 1806 Errors in checkRCA for secex_yp
 * All HS 6 has RCA and some are missing rca_wld
 * All HS 2 and 4 are missing RCA, better to show it than make a avg o rca's (like is today)
 
-
 * Found 185625 Errors in checkGrowth for secex_ybp
 * Found 2231 Errors in checkECI for secex_yb
 * Found 1406 Errors in checkECI for secex_yw
@@ -390,20 +389,42 @@ Found 1806 Errors in checkRCA for secex_yp
 ### Report DV2
 
 * Found 116109 Errors in checkValUSD for secex_ymb
+  * 2001	1	ac010002
+
 * Found 38225589 Errors in checkValUSD for secex_ymbp
+  * 2001	1	ac	02
+
 * Found 60994732 Errors in checkValUSD for secex_ymbpw
 * Found 3334462 Errors in checkValUSD for secex_ymbw
 * Found 23602 Errors in checkValUSD for secex_ymp
 
+ECI 
+
 * Found 1862 Errors in checkECI for secex_ymb
-* Found 30718 Errors in checkECI for secex_ymw
+  *  Missing just for month=0
+
+* Found 30718 Errors in checkECI for secex_ymw (should consider month=0 ? )
+  * 2001	1	af	
+
+DIVERSITY
 
 * Found 233687 Errors in checkDiversity for secex_ymb
+  * 2001	1	ac
+
 * Found 172498 Errors in checkDiversity for secex_ymp
+  *  2001	1	01
+
 * Found 31056 Errors in checkDiversity for secex_ymw
+  *  2001	1	af
+
+GROWTH
 
 * Found 110600 Errors in checkGrowth_pct for secex_ymb
+  * 2006	1	ac	2
+
 * Found 18023 Errors in checkGrowth for secex_ymw
+  * 2006	1	af
+
 * Found 98530 Errors in checkGrowth for secex_ymp
 * Found 5790 Errors in checkGrowth_pct for secex_ymb
 * Found 391 Errors in checkGrowth for secex_ymw
@@ -412,8 +433,13 @@ Found 1806 Errors in checkRCA for secex_yp
 * Found 175540 Errors in checkPCI for secex_ymp
 
 * Found 22269738 Errors in checkOpportunity for secex_ymbp
+  * 2001	1	ac	021101
 
 * Found 9158527 Errors in checkDistance for secex_ymbp
+  * 2001	1	ac	021101
 
 * Found 4375593 Errors in checkRCA for secex_ymbp
+  * 2001	1	ac	09
+
 * Found 157572 Errors in checkRCA for secex_ymp
+  * 2001	1	01
