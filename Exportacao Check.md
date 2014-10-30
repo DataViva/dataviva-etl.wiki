@@ -17,6 +17,8 @@ Then run the Script:
 
 ## Reports
 
+The errors reported above are relative to a difference between the MDIC Site and Raw Data.
+
 <pre>
 Error on 1/2007 : -19232312.0
 Site: 10983867609
