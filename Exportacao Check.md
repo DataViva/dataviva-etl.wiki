@@ -161,10 +161,10 @@ Temos uma verificação dos dados por meio deste script:
 https://github.com/DataViva/datavivaetl/blob/master/exportacao/qvs/CheckDados.qvs
 
 O que fazemos aqui é:
-1. Escolhe um ano para verificação
-2. Pega o Data Sent, filtrar por este ano somando o valor de exportação por Cidade
-3. Pegamos o Raw Data do ano especificado e somamos o valor por Cidade
-4. Fazemos uma subtração do valor de Data Sent por Raw Data, e se tiver algum caso onde o valor é diferente de 0, temos um erro
+* 1. Escolhe um ano para verificação
+* 2. Pega o Data Sent, filtrar por este ano somando o valor de exportação por Cidade
+* 3. Pegamos o Raw Data do ano especificado e somamos o valor por Cidade
+* 4. Fazemos uma subtração do valor de Data Sent por Raw Data, e se tiver algum caso onde o valor é diferente de 0, temos um erro
 
 # 3: Data Sent  x Dataviva
 
